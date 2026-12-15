@@ -397,7 +397,7 @@ body.ready .loop path{animation-play-state:running}
   <div class="mid" id="band-title">01 · 封面</div>
   <div class="line"></div>
   <div class="side r">
-    <span class="pageno"><span id="pageno">01</span><small>/<span id="ptotal">05</span></small></span>
+    <span class="pageno"><span id="pageno">01</span><small>/<span id="ptotal">06</span></small></span>
     <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
       <path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>
     </svg>
@@ -426,14 +426,14 @@ body.ready .loop path{animation-play-state:running}
       </svg>
     </h1>
     <div class="a" style="--d:.36s"><h2 class="title">个人<span class="marker">&lt;作品集&gt;</span></h2></div>
-    <p class="hero-en a" style="--d:.46s">我是吴政鸿，北京邮电大学计算机类 2026 级本科生。<br>做过三个从 0 到 1 的产品：能装进 Windows 的 AI 换衣间、带三人团队做完的跨境广告助手，还有一部只给自己用的 Android 待办。</p>
+    <p class="hero-en a" style="--d:.46s">我是吴政鸿，北京邮电大学计算机类 2026 级本科生。<br>做过四个从 0 到 1 的产品：带三人团队做完的跨境广告助手、能装进 Windows 的 AI 换衣间、把 Steam 创意工坊收进本地库的壁纸工具，还有一部只给自己用的 Android 待办。</p>
     <div class="hero-meta a" style="--d:.56s">
       <span><svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 100-8 4 4 0 000 8zM4 20c0-3.4 3.6-6 8-6s8 2.6 8 6"/></svg>吴政鸿 · 北京邮电大学</span>
       <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>可实习 2027.01.16 – 02.26</span>
       <span><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg>gz070868@163.com</span>
     </div>
     <div class="hero-cta a" style="--d:.66s">
-      <a class="btn blue" href="#lookroom">看作品 <i>↓</i></a>
+      <a class="btn blue" href="#adlab">看作品 <i>↓</i></a>
       <a class="btn" href="#about">全部链接 <i>→</i></a>
       <a class="btn" href="#about">关于我 <i>→</i></a>
     </div>
@@ -442,20 +442,79 @@ body.ready .loop path{animation-play-state:running}
 
   <div class="marquee hover-pause" aria-hidden="true">
     <div class="mq-track" id="mq">
-      <span>LOOKROOM <i>✦</i> AI 换衣间 <i>✦</i> ADLAB <i>✦</i> 跨境广告助手 <i>✦</i> HLIME <i>✦</i> 手机待办 <i>✦</i> 产品方法 <i>✦</i> 前端与设计 <i>✦</i></span>
+      <span>ADLAB <i>✦</i> 跨境广告助手 <i>✦</i> LOOKROOM <i>✦</i> AI 换衣间 <i>✦</i> WALLDIVE <i>✦</i> 壁纸工坊 <i>✦</i> HLIME <i>✦</i> 手机待办 <i>✦</i> 产品方法 <i>✦</i> 前端与设计 <i>✦</i></span>
     </div>
   </div>
 </section>
 
-<!-- ======================= 02 LookRoom ======================= -->
-<section class="panel proj" id="lookroom" data-no="02" data-band="02 · LookRoom">
+<!-- ======================= 02 AdLab ======================= -->
+<section class="panel proj" id="adlab" data-no="02" data-band="02 · AdLab">
+  <div class="float ellipse" style="left:-56px;top:10%;width:170px;height:86px;opacity:.85;--fx:-16;--fy:10;--sy:.18"></div>
+  <div class="float spark" style="right:5%;top:14%;--fx:18;--fy:-10;--sy:-.18"></div>
+
+  <div class="wrap">
+    <div class="pj-head reveal">
+      <span class="pnum">01</span>
+      <h2 class="pj-title">AdLab · 跨境电商广告生成与分析助手</h2>
+      <p class="pj-sub">把商品，变成更好的广告。—— 项目负责人 · 3 人团队 · 北京市区域赛一等奖</p>
+      <div class="pj-tags">
+        <span class="chip" style="background:var(--yellow);border-color:var(--ink)">北京市区域赛一等奖</span>
+        <span class="chip">第二届全国人工智能应用创新大赛</span>
+        <span class="chip">备战国赛</span>
+        <span class="chip">已申请雏雁计划</span>
+      </div>
+    </div>
+
+    <div class="pj-main">
+      <figure class="reveal-media">
+        <div class="frame"><img src="assets/al-report.webp" alt="AdLab 复盘报告截图"></div>
+        <figcaption class="figcap"><span class="ctag">复盘报告 · 真实输出</span>先说「整体赚钱但不宽裕」，再逐项解释 CTR / CVR / CPA，最后写明「这份表没覆盖到…判断不了」。</figcaption>
+      </figure>
+      <div class="pj-side reveal">
+        <div>
+          <h4>我做了什么</h4>
+          <ul>
+            <li>把商品资料压成结构化档案：7 个字段全部标注来源、卖点逐条可追溯；缺数据就显式写「无法计算」。</li>
+            <li>指标不交给模型算：CTR / CVR / CPC / CPA / ROAS 由规则引擎按公式计算，模型只负责解释；复盘 2.9 秒返回。</li>
+            <li>让结论能被核对：7 项未知参数显式标「待确认」，报告最后写出「这份数据判断不了什么」，再给下一步动作。</li>
+          </ul>
+        </div>
+        <div class="demo">
+          <div class="ttl">在线体验（需登录）</div>
+          <div class="row"><span>账号</span><code>judge</code><button class="chip copy" type="button" data-copy="judge"><i>⧉</i>复制</button></div>
+          <div class="row"><span>密码</span><code>AdLab2026</code><button class="chip copy" type="button" data-copy="AdLab2026"><i>⧉</i>复制</button></div>
+        </div>
+        <div class="pj-links">
+          <a class="chip a" href="https://adlab.top" target="_blank" rel="noopener"><i>↗</i>在线体验 adlab.top</a>
+          <a class="chip" href="https://github.com/crisfeng0309-ux/Ai-project" target="_blank" rel="noopener"><i>↗</i>源码（团队仓库）</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="ribbon reveal"><b>RESULT</b><span>第二届全国人工智能应用创新大赛 · 北京市区域赛一等奖（2026.11，团队负责人） · 备战国赛 · 作品已申请学校雏雁计划</span></div>
+
+    <div class="pj-row eq">
+      <figure class="reveal-media">
+        <div class="frame"><img src="assets/al-compare.webp" alt="AdLab 版本横向对比图表"></div>
+        <figcaption class="figcap"><span class="ctag">版本横向对比</span>CPA / CTR / CVR 都由规则引擎按公式算，模型只负责解释。</figcaption>
+      </figure>
+      <figure class="reveal-media" style="transition-delay:.1s">
+        <div class="frame"><img src="assets/image13.webp" alt="AdLab 生成的广告素材示例"></div>
+        <figcaption class="figcap"><span class="ctag">素材示例</span>从商品理解到创意策略，再到可直接投放的广告图与文案。</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 03 LookRoom ======================= -->
+<section class="panel proj" id="lookroom" data-no="03" data-band="03 · LookRoom">
   <div class="float ellipse" style="right:-46px;top:5%;width:150px;height:76px;opacity:.85;--fx:18;--fy:10;--sy:-.2"></div>
   <div class="float spark" style="left:4%;top:18%;--fx:-18;--fy:-10;--sy:.2"></div>
   <div class="float spark blue" style="right:7%;bottom:14%;width:16px;height:16px;--fx:14;--fy:10;--sy:-.12"></div>
 
   <div class="wrap">
     <div class="pj-head reveal">
-      <span class="pnum">01</span>
+      <span class="pnum">02</span>
       <h2 class="pj-title">LookRoom AI 换衣间</h2>
       <p class="pj-sub">把喜欢的衣服，穿在自己身上。—— Windows 桌面端 v1.2.1 · 独立开发</p>
       <div class="pj-tags">
@@ -508,73 +567,75 @@ body.ready .loop path{animation-play-state:running}
   </div>
 </section>
 
-<!-- ======================= 03 AdLab ======================= -->
-<section class="panel proj" id="adlab" data-no="03" data-band="03 · AdLab">
-  <div class="float ellipse" style="left:-56px;top:10%;width:170px;height:86px;opacity:.85;--fx:-16;--fy:10;--sy:.18"></div>
-  <div class="float spark" style="right:5%;top:14%;--fx:18;--fy:-10;--sy:-.18"></div>
+<!-- ======================= 04 WallDive ======================= -->
+<section class="panel proj" id="walldive" data-no="04" data-band="04 · WallDive">
+  <div class="float ellipse" style="left:-46px;top:8%;width:150px;height:76px;opacity:.85;--fx:18;--fy:10;--sy:-.2"></div>
+  <div class="float spark" style="right:5%;top:16%;--fx:18;--fy:-10;--sy:.2"></div>
+  <div class="float spark blue" style="left:6%;bottom:12%;width:16px;height:16px;--fx:14;--fy:10;--sy:-.12"></div>
 
   <div class="wrap">
     <div class="pj-head reveal">
-      <span class="pnum">02</span>
-      <h2 class="pj-title">AdLab · 跨境电商广告生成与分析助手</h2>
-      <p class="pj-sub">把商品，变成更好的广告。—— 项目负责人 · 3 人团队 · 北京市区域赛一等奖</p>
+      <span class="pnum">03</span>
+      <h2 class="pj-title">WallDive · 壁纸工坊</h2>
+      <p class="pj-sub">把动态壁纸，收进本地库。—— Windows 桌面端 v1.0.0 · 独立开发</p>
       <div class="pj-tags">
-        <span class="chip" style="background:var(--yellow);border-color:var(--ink)">北京市区域赛一等奖</span>
-        <span class="chip">第二届全国人工智能应用创新大赛</span>
-        <span class="chip">备战国赛</span>
-        <span class="chip">已申请雏雁计划</span>
+        <span class="chip" style="background:var(--yellow);border-color:var(--ink)">独立开发</span>
+        <span class="chip">Node 零依赖 + WebView2 宿主</span>
+        <span class="chip">steamcmd · RePKG</span>
+        <span class="chip">壁纸库 · 批量下载 · 解包导出</span>
       </div>
     </div>
 
     <div class="pj-main">
       <figure class="reveal-media">
-        <div class="frame"><img src="assets/al-report.webp" alt="AdLab 复盘报告截图"></div>
-        <figcaption class="figcap"><span class="ctag">复盘报告 · 真实输出</span>先说「整体赚钱但不宽裕」，再逐项解释 CTR / CVR / CPA，最后写明「这份表没覆盖到…判断不了」。</figcaption>
+        <div class="frame"><img src="assets/wal-library.webp" alt="WallDive 壁纸库界面"></div>
+        <figcaption class="figcap"><span class="ctag">壁纸库 · Library</span>9 项本地工坊项目按 场景 / 视频 / 网页 / 应用 分类；每张卡片都能导出、应用、打开文件夹。</figcaption>
       </figure>
       <div class="pj-side reveal">
         <div>
           <h4>我做了什么</h4>
           <ul>
-            <li>把商品资料压成结构化档案：7 个字段全部标注来源、卖点逐条可追溯；缺数据就显式写「无法计算」。</li>
-            <li>指标不交给模型算：CTR / CVR / CPC / CPA / ROAS 由规则引擎按公式计算，模型只负责解释；复盘 2.9 秒返回。</li>
-            <li>让结论能被核对：7 项未知参数显式标「待确认」，报告最后写出「这份数据判断不了什么」，再给下一步动作。</li>
+            <li>一个人从 0 到 1：需求 → 界面 → 本地服务 → 桌面宿主 → 发布 v1.0.0，含发现、下载队列、壁纸库、导出四块。</li>
+            <li>三层结构：零依赖 Node 服务（API + SSE 进度）+ 静态前端 + C# WinForms / WebView2 窗口宿主，双击即用。</li>
+            <li>打通三件杂活：steamcmd 常驻会话与进度解析、RePKG 解包场景素材、桌面动作助手（打开文件夹 / 应用壁纸）。</li>
           </ul>
         </div>
-        <div class="demo">
-          <div class="ttl">在线体验（需登录）</div>
-          <div class="row"><span>账号</span><code>judge</code><button class="chip copy" type="button" data-copy="judge"><i>⧉</i>复制</button></div>
-          <div class="row"><span>密码</span><code>AdLab2026</code><button class="chip copy" type="button" data-copy="AdLab2026"><i>⧉</i>复制</button></div>
+        <div>
+          <h4>取舍与边界</h4>
+          <ul>
+            <li>纯本地：数据、下载、导出都在本机；不联网也能浏览、预览、导出已有壁纸。</li>
+            <li>只做 Windows x64：依赖 WebView2 运行时；exe 未签名，首次运行会有 SmartScreen 提示。</li>
+            <li>下载走 steamcmd，需要自己的 Steam 登录；关键词搜索需 Steam Web API Key 或可用代理。</li>
+          </ul>
         </div>
         <div class="pj-links">
-          <a class="chip a" href="https://adlab.top" target="_blank" rel="noopener"><i>↗</i>在线体验 adlab.top</a>
-          <a class="chip" href="https://github.com/crisfeng0309-ux/Ai-project" target="_blank" rel="noopener"><i>↗</i>源码（团队仓库）</a>
+          <a class="chip a" href="https://github.com/cilin-dash/walldive" target="_blank" rel="noopener"><i>↗</i>源码 · walldive</a>
+          <a class="chip" href="https://github.com/cilin-dash/walldive#readme" target="_blank" rel="noopener"><i>↗</i>README · 功能与边界</a>
         </div>
       </div>
     </div>
 
-    <div class="ribbon reveal"><b>RESULT</b><span>第二届全国人工智能应用创新大赛 · 北京市区域赛一等奖（2026.11，团队负责人） · 备战国赛 · 作品已申请学校雏雁计划</span></div>
-
-    <div class="pj-row eq">
+    <div class="pj-row">
       <figure class="reveal-media">
-        <div class="frame"><img src="assets/al-compare.webp" alt="AdLab 版本横向对比图表"></div>
-        <figcaption class="figcap"><span class="ctag">版本横向对比</span>CPA / CTR / CVR 都由规则引擎按公式算，模型只负责解释。</figcaption>
+        <div class="frame"><img src="assets/wal-export.webp" alt="WallDive 导出完成界面"></div>
+        <figcaption class="figcap"><span class="ctag">导出 · Export</span>场景类用 RePKG 解出 scene.json、材质与着色器；导出完成后直接打开目录。</figcaption>
       </figure>
       <figure class="reveal-media" style="transition-delay:.1s">
-        <div class="frame"><img src="assets/image13.webp" alt="AdLab 生成的广告素材示例"></div>
-        <figcaption class="figcap"><span class="ctag">素材示例</span>从商品理解到创意策略，再到可直接投放的广告图与文案。</figcaption>
+        <div class="frame"><img src="assets/wal-discover.webp" alt="WallDive 发现页界面"></div>
+        <figcaption class="figcap"><span class="ctag">发现 · Discover</span>热门 / 最新 / 好评，按类型与标签筛选；没配搜索通道时给明确提示，不假装有结果。</figcaption>
       </figure>
     </div>
   </div>
 </section>
 
-<!-- ======================= 04 hLime ======================= -->
-<section class="panel proj" id="hlime" data-no="04" data-band="04 · hLime">
+<!-- ======================= 05 hLime ======================= -->
+<section class="panel proj" id="hlime" data-no="05" data-band="05 · hLime">
   <div class="float ellipse" style="right:-30px;top:7%;width:160px;height:80px;opacity:.85;--fx:18;--fy:10;--sy:-.18"></div>
   <div class="float spark" style="left:5%;bottom:16%;--fx:-18;--fy:-10;--sy:.16"></div>
 
   <div class="wrap">
     <div class="pj-head reveal">
-      <span class="pnum">03</span>
+      <span class="pnum">04</span>
       <h2 class="pj-title">hLime · 手机里的待办</h2>
       <p class="pj-sub">一天一屏。选一天，把事排进时间，做完划掉。之外没有别的。—— 独立开发 · Android · 2026.12</p>
       <div class="pj-tags">
@@ -631,15 +692,15 @@ body.ready .loop path{animation-play-state:running}
   </div>
 </section>
 
-<!-- ======================= 05 关于我 ======================= -->
-<section class="panel about" id="about" data-no="05" data-band="05 · 关于我">
+<!-- ======================= 06 关于我 ======================= -->
+<section class="panel about" id="about" data-no="06" data-band="06 · 关于我">
   <div class="float blob b2" style="left:auto;right:-260px;top:-170px;width:460px;height:460px;--fx:16;--fy:12;--sy:.1"></div>
   <div class="float spark" style="right:9%;bottom:24%;--fx:16;--fy:-10;--sy:-.14"></div>
   <div class="float ellipse about-float"></div>
 
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="kicker">05 / About</div>
+      <div class="kicker">06 / About</div>
       <h2 class="title" style="margin-top:10px">先做出来，<em>再</em>把它改对。</h2>
       <p class="sec-lead">比起把模型刷到更高的分数，我更在意它能不能被真实的人用起来——这也是我做每件东西的起点。</p>
     </div>
@@ -648,9 +709,9 @@ body.ready .loop path{animation-play-state:running}
       <div class="disc-wrap reveal">
         <div class="disc"><img src="assets/avatar.jpg" alt="吴政鸿"><span class="sticker">AI 应用 · 2026</span></div>
         <div class="about-stats">
-          <div><b data-count="3">0</b><span>从 0 到 1 的产品</span></div>
+          <div><b data-count="4">0</b><span>从 0 到 1 的产品</span></div>
           <div><b data-count="1">0</b><span>项市级一等奖</span></div>
-          <div><b data-count="5">0</b><span>次版本迭代</span></div>
+          <div><b data-count="4">0</b><span>个公开仓库</span></div>
         </div>
         <div class="skills">
           <div class="skill"><b>内容与设计</b><span class="track"><i class="fill" style="--w:92%"></i></span><span class="lv">熟练</span></div>
@@ -664,7 +725,7 @@ body.ready .loop path{animation-play-state:running}
       <div class="about-right reveal" style="transition-delay:.1s">
         <div class="bio">
           <p>我是吴政鸿，北京邮电大学<span class="hl">计算机类 2026 级</span>本科生（大一），方向是 AI 应用与智能体。产品经理导论在修，C 语言在修，Python 在学。</p>
-          <p>过去半年做了三件从 0 到 1 的事：一个人把 <b>LookRoom</b> 做成能安装的 Windows 桌面应用；和两位同学一起把 <b>AdLab</b> 做成可演示的智能体，拿到第二届全国人工智能应用创新大赛<b>北京市区域赛一等奖</b>；还给自己写了一部 Android 待办 <b>hLime</b>，从界面一路做到 1.4 版。</p>
+          <p>过去半年做了四件从 0 到 1 的事：一个人把 <b>LookRoom</b> 做成能安装的 Windows 桌面 AI 换衣间，把 <b>WallDive</b> 做成能从 Steam 创意工坊下载、解包、管理壁纸的 Windows 工具；和两位同学一起把 <b>AdLab</b> 做成可演示的智能体，拿到第二届全国人工智能应用创新大赛<b>北京市区域赛一等奖</b>；还给自己写了一部 Android 待办 <b>hLime</b>，从界面一路做到 1.4 版。</p>
         </div>
 
         <dl class="info-grid">
@@ -675,7 +736,7 @@ body.ready .loop path{animation-play-state:running}
           <div><dt>可实习</dt><dd>2027.01.16 – 2027.02.26</dd></div>
           <div><dt>邮箱</dt><dd><a href="mailto:gz070868@163.com">gz070868@163.com</a></dd></div>
           <div><dt>GitHub</dt><dd><a href="https://github.com/cilin-dash" target="_blank" rel="noopener">github.com/cilin-dash</a></dd></div>
-          <div><dt>仓库</dt><dd><a href="https://github.com/cilin-dash?tab=repositories" target="_blank" rel="noopener">portfolio · hlime · lookroom</a></dd></div>
+          <div><dt>仓库</dt><dd><a href="https://github.com/cilin-dash?tab=repositories" target="_blank" rel="noopener">portfolio · walldive · lookroom · hlime</a></dd></div>
         </dl>
 
         <div class="quote reveal">我现在在补的是<b>工程底子</b>：把 LookRoom 的生成链路做成可评测、可复现的流程；下一步想进真实的 AI 应用团队，做能被人每天用的工具。</div>
@@ -686,6 +747,7 @@ body.ready .loop path{animation-play-state:running}
           <a class="chip" href="https://adlab.top" target="_blank" rel="noopener"><i>↗</i>AdLab 在线体验</a>
           <a class="chip" href="https://github.com/crisfeng0309-ux/Ai-project" target="_blank" rel="noopener"><i>↗</i>AdLab 源码</a>
           <a class="chip" href="https://github.com/cilin-dash/lookroom" target="_blank" rel="noopener"><i>↗</i>LookRoom 源码</a>
+          <a class="chip" href="https://github.com/cilin-dash/walldive" target="_blank" rel="noopener"><i>↗</i>WallDive 源码</a>
           <a class="chip" href="https://github.com/cilin-dash/hlime" target="_blank" rel="noopener"><i>↗</i>hLime 源码</a>
           <a class="chip" href="portfolio.pdf" target="_blank" rel="noopener"><i>↗</i>作品集 PDF</a>
           <a class="chip" href="#" data-copy="gz070868@163.com"><i>⧉</i>复制邮箱</a>

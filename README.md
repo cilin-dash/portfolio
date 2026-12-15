@@ -5,7 +5,7 @@
 - 在线地址：https://cilin-dash.github.io/portfolio/
 - 同源 PDF：`portfolio.pdf`（纸色版 5 页）
 
-页面顺序：**封面 → 01 LookRoom → 02 AdLab → 03 hLime → 关于我**。
+页面顺序：**封面 → 01 AdLab → 02 LookRoom → 03 WallDive → 04 hLime → 关于我**。
 每个项目是一整屏，往下一屏刚好是一个项目。
 
 ## 内容
@@ -13,18 +13,19 @@
 | 屏 | 内容 | 素材 |
 | --- | --- | --- |
 | 封面 | `Portfolio` 手写 P + 三个入口 | — |
-| 01 LookRoom | Windows 桌面端 AI 换衣间：独立开发 | `lr-studio` / `lr-lightbox` / `lr-faceswap` |
-| 02 AdLab | 跨境电商广告生成与分析助手：项目负责人、团队源码、在线体验 `adlab.top` | `al-report` / `al-compare` / `image13` |
-| 03 hLime | Android 待办：独立开发，1.0 → 1.4 | `hl-list` / `hl-new` / `hl-edit` |
+| 01 AdLab | 跨境电商广告生成与分析助手：项目负责人、团队源码、在线体验 `adlab.top` | `al-report` / `al-compare` / `image13` |
+| 02 LookRoom | Windows 桌面端 AI 换衣间：独立开发 | `lr-studio` / `lr-lightbox` / `lr-faceswap` |
+| 03 WallDive | Windows 桌面端壁纸工坊：独立开发，Steam 创意工坊抓取 / 解包 / 本地库 | `wal-library` / `wal-export` / `wal-discover` |
+| 04 hLime | Android 待办：独立开发，1.0 → 1.4 | `hl-list` / `hl-new` / `hl-edit` |
 | 关于我 | 照片、数字、技能、信息表、全部链接 | `avatar.jpg` |
 
-图片都是 WebP，体积合计约 2.8MB；改图只需替换 `assets/` 里同名文件。
+图片都是 WebP；改图只需替换 `assets/` 里同名文件。
 
 ## 改内容
 
-- 页面锚点：`#cover` / `#lookroom` / `#adlab` / `#hlime` / `#about`（都在 `index.html` 的 `<section class="panel">` 上）。
-- 链接已全部接上：GitHub（`cilin-dash`）、LookRoom 安装包与源码、hLime 源码/APK/全部版本、AdLab 体验与团队源码。
-- 新增一个项目：复制一个 `<section class="panel proj">`，`id` / `data-no` / `data-band` / `.pnum` / `.pj-title` 一起改；顶栏的 `01/05` 页码会按 section 数量自动算。
+- 页面锚点：`#cover` / `#adlab` / `#lookroom` / `#walldive` / `#hlime` / `#about`（都在 `index.html` 的 `<section class="panel">` 上）。
+- 链接已全部接上：GitHub（`cilin-dash`）、WallDive / LookRoom 源码、LookRoom 安装包、hLime 源码/APK/全部版本、AdLab 体验与团队源码。
+- 新增一个项目：复制一个 `<section class="panel proj">`，`id` / `data-no` / `data-band` / `.pnum` / `.pj-title` 一起改；顶栏的 `01/06` 页码会按 section 数量自动算。
 - 每屏顶部的蓝色页眉（`.band`）显示当前屏的编号和名字，滚动时自动更新，逻辑在脚本末尾。
 
 ## 动效（全部纯 CSS + 10 行 JS）
