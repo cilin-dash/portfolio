@@ -3,7 +3,7 @@
 一个单页动效作品集：`index.html` + 放在 `assets/` 里的图片，没有框架、没有构建步骤、没有外部字体和追踪。双击 `index.html` 就能看，也可以直接丢到 GitHub Pages / Netlify / 任何静态托管上。
 
 - 在线地址：https://cilin-dash.github.io/portfolio/
-- 同源 PDF：`portfolio.pdf`（纸色版 4 页）
+- 同源 PDF：`portfolio.pdf`（由本页打印导出，A4 纵向 7 页：封面 + 5 个项目 + 关于）
 
 页面顺序：**封面 → 01 AdLab → 02 LookRoom → 03 WallDive → 04 hLime → 05 MJ 象棋 → 关于我**。
 每个项目是一整屏，往下一屏刚好是一个项目。
