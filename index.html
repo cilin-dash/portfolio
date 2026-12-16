@@ -365,11 +365,64 @@ body.ready .loop path{animation-play-state:running}
   .hero .a{opacity:1 !important;transform:none !important}
   .float{transform:none !important}
 }
+@page{size:A4 portrait;margin:10mm 9mm 10mm}
 @media print{
-  .band,#intro,.scroll-cue,.marquee,.float,.ring,.spark,.tag{display:none !important}
-  .panel{min-height:auto;padding:20mm 0;break-after:page}
-  .reveal,.reveal-media{opacity:1 !important;transform:none !important}
+  html,body{background:#F4F3EF !important}
+  body{overflow:visible !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .band,#intro,.scroll-cue,.marquee,.float,.ring,.spark,.tag,.hero-cta,.site-foot a.totop{display:none !important}
+  .panel{min-height:auto !important;padding:0 0 4mm !important;break-after:page;background:transparent !important;overflow:visible !important}
+  section.panel:last-of-type{break-after:auto !important}
+  .panel.hero{min-height:270mm !important;padding:0 !important;display:flex;justify-content:center}
+  .hero .a,.reveal,.reveal-media{opacity:1 !important;transform:none !important}
   .loop path{stroke-dashoffset:0 !important}
+  .skill .fill{transform:scaleX(1) !important}
+  .wrap{width:100% !important;max-width:none !important}
+  .pj-main{grid-template-columns:1.05fr 1fr !important;gap:18px !important;margin-top:0 !important}
+  .pj-row{grid-template-columns:1fr 1fr !important;gap:14px !important;margin-top:12px !important}
+  .about-grid{grid-template-columns:190px 1fr !important;gap:20px !important}
+  .about .sec-head{margin-bottom:10px !important}
+  .hero-title{font-size:68px !important}
+  .hero h2{font-size:38px !important}
+  .hero-en{font-size:13px !important;max-width:48ch !important;margin-top:12px !important}
+  .hero-meta{font-size:11px !important;margin-top:12px !important}
+  .title{font-size:30px !important}
+  .pj-title{font-size:26px !important}
+  .pnum{font-size:46px !important}
+  .pj-sub{font-size:11.5px !important}
+  .pj-head{margin-bottom:8px !important}
+  .pj-tags{margin-top:7px !important}
+  .pj-tags .chip{height:24px !important;font-size:9.5px !important}
+  .pj-side{gap:9px !important}
+  .pj-side h4{font-size:9.5px !important;margin-bottom:4px !important}
+  .pj-side ul{gap:5px !important}
+  .pj-side li{font-size:11.8px !important;line-height:1.6 !important;padding-left:11px !important}
+  .files li{padding:5px 0 !important;font-size:10.5px !important}
+  .files code{font-size:10px !important}
+  .files span{font-size:10px !important}
+  .ribbon{font-size:11px !important;padding:8px 13px !important;margin-top:12px !important}
+  .figcap{font-size:10.5px !important;margin-top:6px !important}
+  .demo{padding:8px 10px !important;gap:4px !important}
+  .demo .ttl{font-size:9px !important}
+  .demo .row{font-size:10px !important}
+  .demo code{font-size:10px !important}
+  .pj-links{gap:6px !important}
+  .chip{height:29px !important;font-size:11px !important;padding:0 12px !important}
+  .site-foot{margin-top:6mm !important;padding-top:7px !important;font-size:9.5px !important}
+  .about .bio{font-size:12.5px !important;line-height:1.75 !important;gap:7px !important}
+  .about-stats{margin-top:14px !important;gap:4px !important}
+  .about-stats b{font-size:28px !important}
+  .about-stats span{font-size:8.5px !important}
+  .disc{width:150px !important;height:150px !important}
+  .disc span{font-size:60px !important}
+  .disc .sticker{font-size:13px !important;padding:4px 10px !important}
+  .skills{margin-top:12px !important;gap:5px !important}
+  .skill{font-size:10px !important;grid-template-columns:64px 1fr 48px !important}
+  .skill .track{height:5px !important}
+  .info-grid div{font-size:11px !important;padding:5px 0 !important;grid-template-columns:60px 1fr !important}
+  .about .quote{font-size:11px !important;padding:8px 12px !important}
+  .linkwall{gap:6px !important}
+  .linkwall .lbl{font-size:8.5px !important}
+  figure,.frame,.ribbon,.quote,.demo,.files,.info-grid,.skills,.shots3{break-inside:avoid}
 }
 </style>
 <noscript><style>
@@ -775,9 +828,9 @@ body.ready .loop path{animation-play-state:running}
       <div class="disc-wrap reveal">
         <div class="disc"><img src="assets/avatar.jpg" alt="吴政鸿"><span class="sticker">AI 应用 · 2026</span></div>
         <div class="about-stats">
-          <div><b data-count="5">0</b><span>从 0 到 1 的产品</span></div>
-          <div><b data-count="1">0</b><span>项市级一等奖</span></div>
-          <div><b data-count="5">0</b><span>个公开仓库</span></div>
+          <div><b data-count="5">5</b><span>从 0 到 1 的产品</span></div>
+          <div><b data-count="1">1</b><span>项市级一等奖</span></div>
+          <div><b data-count="5">5</b><span>个公开仓库</span></div>
         </div>
         <div class="skills">
           <div class="skill"><b>内容与设计</b><span class="track"><i class="fill" style="--w:92%"></i></span><span class="lv">熟练</span></div>
@@ -863,6 +916,8 @@ body.ready .loop path{animation-play-state:running}
         if (!e.isIntersecting) return;
         cio.unobserve(e.target);
         var el = e.target, to = parseInt(el.dataset.count, 10) || 0;
+        if (el.dataset.fixed === '1' || (window.matchMedia && window.matchMedia('print').matches)) { el.textContent = el.dataset.count; return; }
+        el.textContent = '0';
         var t0 = performance.now(), dur = 1000;
         var step = function(t){
           var p = Math.min(1, (t - t0) / dur);
@@ -988,6 +1043,13 @@ body.ready .loop path{animation-play-state:running}
   var mq = $('#mq');
   if (mq) mq.innerHTML += mq.innerHTML;
 })();
+
+  /* 打印 / 导出 PDF 前：让所有内容就位 */
+  window.addEventListener('beforeprint', function(){
+    document.body.classList.add('ready');
+    $$('.reveal,.reveal-media').forEach(function(el){ el.classList.add('in'); });
+    $$('[data-count]').forEach(function(el){ el.dataset.fixed = '1'; el.textContent = el.dataset.count; });
+  });
 </script>
 </body>
 </html>
