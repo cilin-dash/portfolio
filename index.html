@@ -397,7 +397,7 @@ body.ready .loop path{animation-play-state:running}
   <div class="mid" id="band-title">01 · 封面</div>
   <div class="line"></div>
   <div class="side r">
-    <span class="pageno"><span id="pageno">01</span><small>/<span id="ptotal">06</span></small></span>
+    <span class="pageno"><span id="pageno">01</span><small>/<span id="ptotal">07</span></small></span>
     <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
       <path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>
     </svg>
@@ -426,7 +426,7 @@ body.ready .loop path{animation-play-state:running}
       </svg>
     </h1>
     <div class="a" style="--d:.36s"><h2 class="title">个人<span class="marker">&lt;作品集&gt;</span></h2></div>
-    <p class="hero-en a" style="--d:.46s">我是吴政鸿，北京邮电大学计算机类 2026 级本科生。<br>做过四个从 0 到 1 的产品：带三人团队做完的跨境广告助手、能装进 Windows 的 AI 换衣间、把 Steam 创意工坊收进本地库的壁纸工具，还有一部只给自己用的 Android 待办。</p>
+    <p class="hero-en a" style="--d:.46s">我是吴政鸿，北京邮电大学计算机类 2026 级本科生。<br>做过五个从 0 到 1 的产品：带三人团队做完的跨境广告助手、能装进 Windows 的 AI 换衣间、把 Steam 创意工坊收进本地库的壁纸工具、一部只给自己用的 Android 待办，还有一部手机里的中国象棋 App。</p>
     <div class="hero-meta a" style="--d:.56s">
       <span><svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 100-8 4 4 0 000 8zM4 20c0-3.4 3.6-6 8-6s8 2.6 8 6"/></svg>吴政鸿 · 北京邮电大学</span>
       <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>可实习 2027.01.16 – 02.26</span>
@@ -442,7 +442,7 @@ body.ready .loop path{animation-play-state:running}
 
   <div class="marquee hover-pause" aria-hidden="true">
     <div class="mq-track" id="mq">
-      <span>ADLAB <i>✦</i> 跨境广告助手 <i>✦</i> LOOKROOM <i>✦</i> AI 换衣间 <i>✦</i> WALLDIVE <i>✦</i> 壁纸工坊 <i>✦</i> HLIME <i>✦</i> 手机待办 <i>✦</i> 产品方法 <i>✦</i> 前端与设计 <i>✦</i></span>
+      <span>ADLAB <i>✦</i> 跨境广告助手 <i>✦</i> LOOKROOM <i>✦</i> AI 换衣间 <i>✦</i> WALLDIVE <i>✦</i> 壁纸工坊 <i>✦</i> HLIME <i>✦</i> 手机待办 <i>✦</i> MJXIANGQI <i>✦</i> 中国象棋 <i>✦</i> 产品方法 <i>✦</i> 前端与设计 <i>✦</i></span>
     </div>
   </div>
 </section>
@@ -692,15 +692,81 @@ body.ready .loop path{animation-play-state:running}
   </div>
 </section>
 
-<!-- ======================= 06 关于我 ======================= -->
-<section class="panel about" id="about" data-no="06" data-band="06 · 关于我">
+<!-- ======================= 06 MJ象棋 ======================= -->
+<section class="panel proj" id="mjxiangqi" data-no="06" data-band="06 · MJ 象棋">
+  <div class="float ellipse" style="left:-28px;top:8%;width:160px;height:80px;opacity:.85;--fx:-18;--fy:10;--sy:.18"></div>
+  <div class="float spark" style="right:6%;bottom:18%;--fx:18;--fy:-10;--sy:-.16"></div>
+
+  <div class="wrap">
+    <div class="pj-head reveal">
+      <span class="pnum">05</span>
+      <h2 class="pj-title">MJ 象棋 · 手机里的中国象棋</h2>
+      <p class="pj-sub">把网页版象棋做成一部「点开就是棋盘」的安卓 App：单屏、离线、有引擎，也能接大模型。—— 独立开发 · Android · 2026.12</p>
+      <div class="pj-tags">
+        <span class="chip" style="background:var(--yellow);border-color:var(--ink)">独立开发 · 2.1.0</span>
+        <span class="chip">Android 单屏 App · 1.2 MB</span>
+        <span class="chip">内置引擎 · 四档棋力</span>
+        <span class="chip">可选大模型（OpenAI 兼容）</span>
+      </div>
+    </div>
+
+    <div class="pj-main">
+      <figure class="reveal-media">
+        <div class="shots3">
+          <div class="frame phone-shot"><img src="assets/mj-play.webp" alt="MJ 象棋对局界面：棋盘、棋谱与悔棋/和棋/提示/认输/重开"></div>
+          <div class="frame phone-shot"><img src="assets/mj-mate.webp" alt="MJ 象棋绝杀结算弹窗"></div>
+          <div class="frame phone-shot"><img src="assets/mj-cfg.webp" alt="MJ 象棋大模型设置：API 地址、Key、模型名"></div>
+        </div>
+        <figcaption class="figcap"><span class="ctag">界面截图</span>对局 · 绝杀结算 · 大模型设置 —— 390×844 手机视口实测，全程不滚动。</figcaption>
+      </figure>
+      <div class="pj-side reveal">
+        <div>
+          <h4>我做了什么</h4>
+          <ul>
+            <li>把网页 / PWA 版做成安卓 App：单屏棋盘（360–412 宽零滚动）、沉浸全屏 + 常亮、返回键先关弹窗再二次确认，每步自动存档。</li>
+            <li>内置引擎四档棋力（1–4 层 / 120 ms–1.2 s），悔棋、和棋、提示、认输、重开齐全；棋谱繁体记谱与棋盘字形一致。</li>
+            <li>Android 端加原生网络桥绕开 CORS：接 OpenAI 兼容大模型下一手，非法着法或超时自动回落引擎，Key 只存本机。</li>
+            <li>重画自适应图标（漆黑底 + 朱红印章 + 金边「弈」）+ Android 12 启动画面；pointerdown 落子、震动与合成音效。</li>
+          </ul>
+        </div>
+        <div>
+          <h4>取舍与边界</h4>
+          <ul>
+            <li>纯平台 API、不引 Compose / AppCompat：整包 1.2 MB，离线可玩、不申请多余权限。</li>
+            <li>大模型是可选项：不填也能下；填了才生效，失败自动回落引擎，不假装在用 AI。</li>
+            <li>未上真机（本机没有安卓设备 / 模拟器）：APK 经 aapt2 / apksigner 验证，WebView 资源与网页版逐字节对照。</li>
+          </ul>
+        </div>
+        <div>
+          <h4>仓库里的文件</h4>
+          <ul class="files">
+            <li><code>web/</code><span>单屏界面模板与交互（index.template.html · app.template.js）</span></li>
+            <li><code>src/</code><span>原版引擎（index.html）· manifest · sw.js</span></li>
+            <li><code>android/</code><span>Kotlin 壳：全屏、返回键、原生网络桥、震动</span></li>
+            <li><code>release/</code><span>APK 2.1.0 · 网页版 zip · 源码 zip</span></li>
+            <li><code>tools/</code><span>build_apk.ps1 · assemble_web.ps1 · gen_icons.py</span></li>
+            <li><code>docs/</code><span>6 张界面截图、图标、宣传条</span></li>
+          </ul>
+        </div>
+        <div class="pj-links">
+          <a class="chip a" href="https://cilin-dash.github.io/mj-xiangqi/" target="_blank" rel="noopener"><i>↗</i>在线试玩</a>
+          <a class="chip a" href="https://github.com/cilin-dash/mj-xiangqi/releases/download/v2.1.0/MJ-Xiangqi-2.1.0.apk" target="_blank" rel="noopener"><i>↓</i>下载 APK 2.1.0</a>
+          <a class="chip" href="https://github.com/cilin-dash/mj-xiangqi" target="_blank" rel="noopener"><i>↗</i>源码 · mj-xiangqi</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 07 关于我 ======================= -->
+<section class="panel about" id="about" data-no="07" data-band="07 · 关于我">
   <div class="float blob b2" style="left:auto;right:-260px;top:-170px;width:460px;height:460px;--fx:16;--fy:12;--sy:.1"></div>
   <div class="float spark" style="right:9%;bottom:24%;--fx:16;--fy:-10;--sy:-.14"></div>
   <div class="float ellipse about-float"></div>
 
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="kicker">06 / About</div>
+      <div class="kicker">07 / About</div>
       <h2 class="title" style="margin-top:10px">先做出来，<em>再</em>把它改对。</h2>
       <p class="sec-lead">比起把模型刷到更高的分数，我更在意它能不能被真实的人用起来——这也是我做每件东西的起点。</p>
     </div>
@@ -709,9 +775,9 @@ body.ready .loop path{animation-play-state:running}
       <div class="disc-wrap reveal">
         <div class="disc"><img src="assets/avatar.jpg" alt="吴政鸿"><span class="sticker">AI 应用 · 2026</span></div>
         <div class="about-stats">
-          <div><b data-count="4">0</b><span>从 0 到 1 的产品</span></div>
+          <div><b data-count="5">0</b><span>从 0 到 1 的产品</span></div>
           <div><b data-count="1">0</b><span>项市级一等奖</span></div>
-          <div><b data-count="4">0</b><span>个公开仓库</span></div>
+          <div><b data-count="5">0</b><span>个公开仓库</span></div>
         </div>
         <div class="skills">
           <div class="skill"><b>内容与设计</b><span class="track"><i class="fill" style="--w:92%"></i></span><span class="lv">熟练</span></div>
@@ -725,7 +791,7 @@ body.ready .loop path{animation-play-state:running}
       <div class="about-right reveal" style="transition-delay:.1s">
         <div class="bio">
           <p>我是吴政鸿，北京邮电大学<span class="hl">计算机类 2026 级</span>本科生（大一），方向是 AI 应用与智能体。产品经理导论在修，C 语言在修，Python 在学。</p>
-          <p>过去半年做了四件从 0 到 1 的事：一个人把 <b>LookRoom</b> 做成能安装的 Windows 桌面 AI 换衣间，把 <b>WallDive</b> 做成能从 Steam 创意工坊下载、解包、管理壁纸的 Windows 工具；和两位同学一起把 <b>AdLab</b> 做成可演示的智能体，拿到第二届全国人工智能应用创新大赛<b>北京市区域赛一等奖</b>；还给自己写了一部 Android 待办 <b>hLime</b>，从界面一路做到 1.4 版。</p>
+          <p>过去半年做了五件从 0 到 1 的事：一个人把 <b>LookRoom</b> 做成能安装的 Windows 桌面 AI 换衣间，把 <b>WallDive</b> 做成能从 Steam 创意工坊下载、解包、管理壁纸的 Windows 工具；和两位同学一起把 <b>AdLab</b> 做成可演示的智能体，拿到第二届全国人工智能应用创新大赛<b>北京市区域赛一等奖</b>；还给自己写了一部 Android 待办 <b>hLime</b>（1.0 → 1.4），以及一部安卓中国象棋 <b>MJ 象棋</b>（单屏 App + 内置引擎，可选大模型）。</p>
         </div>
 
         <dl class="info-grid">
@@ -736,7 +802,7 @@ body.ready .loop path{animation-play-state:running}
           <div><dt>可实习</dt><dd>2027.01.16 – 2027.02.26</dd></div>
           <div><dt>邮箱</dt><dd><a href="mailto:gz070868@163.com">gz070868@163.com</a></dd></div>
           <div><dt>GitHub</dt><dd><a href="https://github.com/cilin-dash" target="_blank" rel="noopener">github.com/cilin-dash</a></dd></div>
-          <div><dt>仓库</dt><dd><a href="https://github.com/cilin-dash?tab=repositories" target="_blank" rel="noopener">portfolio · walldive · lookroom · hlime</a></dd></div>
+          <div><dt>仓库</dt><dd><a href="https://github.com/cilin-dash?tab=repositories" target="_blank" rel="noopener">portfolio · walldive · lookroom · hlime · mj-xiangqi</a></dd></div>
         </dl>
 
         <div class="quote reveal">我现在在补的是<b>工程底子</b>：把 LookRoom 的生成链路做成可评测、可复现的流程；下一步想进真实的 AI 应用团队，做能被人每天用的工具。</div>
@@ -749,6 +815,7 @@ body.ready .loop path{animation-play-state:running}
           <a class="chip" href="https://github.com/cilin-dash/lookroom" target="_blank" rel="noopener"><i>↗</i>LookRoom 源码</a>
           <a class="chip" href="https://github.com/cilin-dash/walldive" target="_blank" rel="noopener"><i>↗</i>WallDive 源码</a>
           <a class="chip" href="https://github.com/cilin-dash/hlime" target="_blank" rel="noopener"><i>↗</i>hLime 源码</a>
+          <a class="chip" href="https://github.com/cilin-dash/mj-xiangqi" target="_blank" rel="noopener"><i>↗</i>MJ 象棋源码</a>
           <a class="chip" href="portfolio.pdf" target="_blank" rel="noopener"><i>↗</i>作品集 PDF</a>
           <a class="chip" href="#" data-copy="gz070868@163.com"><i>⧉</i>复制邮箱</a>
         </div>
