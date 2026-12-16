@@ -365,14 +365,14 @@ body.ready .loop path{animation-play-state:running}
   .hero .a{opacity:1 !important;transform:none !important}
   .float{transform:none !important}
 }
-@page{size:A4 portrait;margin:10mm 9mm 10mm}
+@page{size:A4 portrait;margin:0}
 @media print{
-  html,body{background:#F4F3EF !important}
+  html,body{background:#F4F3EF !important;margin:0 !important}
   body{overflow:visible !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .band,#intro,.scroll-cue,.marquee,.float,.ring,.spark,.tag,.hero-cta,.site-foot a.totop{display:none !important}
-  .panel{min-height:auto !important;padding:0 0 4mm !important;break-after:page;background:transparent !important;overflow:visible !important}
+  .panel{min-height:auto !important;padding:10mm 9mm 10mm !important;break-after:page;background:transparent !important;overflow:visible !important}
   section.panel:last-of-type{break-after:auto !important}
-  .panel.hero{min-height:270mm !important;padding:0 !important;display:flex;justify-content:center}
+  .panel.hero{min-height:297mm !important;padding:10mm 9mm !important;display:flex;justify-content:center}
   .hero .a,.reveal,.reveal-media{opacity:1 !important;transform:none !important}
   .loop path{stroke-dashoffset:0 !important}
   .skill .fill{transform:scaleX(1) !important}
