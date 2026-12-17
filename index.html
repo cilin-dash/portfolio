@@ -424,6 +424,46 @@ body.ready .loop path{animation-play-state:running}
   .linkwall .lbl{font-size:8.5px !important}
   figure,.frame,.ribbon,.quote,.demo,.files,.info-grid,.skills,.shots3{break-inside:avoid}
 }
+
+/* ── 小吴问答（本地知识库 chatbot） ───────────────────────── */
+.chat-fab{position:fixed;right:22px;bottom:22px;z-index:80;display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 18px 0 14px;border:1.5px solid var(--ink);border-radius:999px;background:var(--blue);color:#fff;font:700 14px/1 "Microsoft YaHei","PingFang SC",sans-serif;cursor:pointer;box-shadow:5px 5px 0 rgba(27,27,31,.18);transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
+.chat-fab:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 rgba(27,27,31,.18)}
+.chat-fab svg{width:18px;height:18px;flex:none}
+.chat-fab i{width:7px;height:7px;border-radius:50%;background:var(--yellow);display:inline-block}
+.chat-panel{position:fixed;right:22px;bottom:84px;z-index:81;width:min(392px,calc(100vw - 28px));height:min(592px,calc(100vh - 110px));display:flex;flex-direction:column;background:var(--bg);border:1.5px solid var(--ink);border-radius:20px;overflow:hidden;box-shadow:10px 10px 0 rgba(61,116,214,.22);opacity:0;transform:translateY(14px) scale(.97);transform-origin:100% 100%;pointer-events:none;transition:opacity .24s var(--ease),transform .24s var(--ease)}
+.chat-panel.open{opacity:1;transform:none;pointer-events:auto}
+.chat-head{display:flex;align-items:center;gap:10px;padding:13px 14px;background:var(--blue);color:#fff;flex:none}
+.chat-head .av{width:36px;height:36px;border-radius:50%;background:var(--yellow);color:var(--ink);display:grid;place-items:center;font:700 17px/1 "Microsoft YaHei",sans-serif;flex:none}
+.chat-head .tt{flex:1;min-width:0}
+.chat-head .tt b{display:block;font-size:14px;line-height:1.2;letter-spacing:.01em}
+.chat-head .tt span{display:block;font-size:10.5px;opacity:.8;margin-top:3px}
+.chat-x{width:30px;height:30px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font-size:14px;cursor:pointer;display:grid;place-items:center;transition:background .2s}
+.chat-x:hover{background:rgba(255,255,255,.3)}
+.chat-body{flex:1;overflow-y:auto;padding:14px 14px 6px;display:flex;flex-direction:column;gap:10px;scrollbar-width:thin}
+.chat-msg{max-width:90%;font-size:13.5px;line-height:1.68;white-space:pre-wrap;word-break:break-word}
+.chat-msg.bot{align-self:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px 14px 14px 4px;padding:9px 12px;color:var(--ink)}
+.chat-msg.me{align-self:flex-end;background:var(--blue);color:#fff;border-radius:14px 14px 4px 14px;padding:9px 12px}
+.chat-msg .lnk{display:inline-flex;align-items:center;gap:4px;margin:7px 5px 0 0;padding:4px 10px;border:1px solid var(--blue);border-radius:999px;color:var(--blue);font-size:12px;text-decoration:none;background:#fff;transition:background .2s,color .2s;white-space:nowrap}
+.chat-msg .lnk:hover{background:var(--blue);color:#fff}
+.chat-msg.bot.typing{display:inline-flex;gap:4px;padding:13px 14px}
+.chat-msg.bot.typing i{width:6px;height:6px;border-radius:50%;background:var(--soft);animation:chatDot 1.1s infinite}
+.chat-msg.bot.typing i:nth-child(2){animation-delay:.15s}
+.chat-msg.bot.typing i:nth-child(3){animation-delay:.3s}
+@keyframes chatDot{0%,60%,100%{transform:translateY(0);opacity:.45}30%{transform:translateY(-4px);opacity:1}}
+.chat-chips{flex:none;display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;padding:8px 12px 6px;border-top:1px solid var(--line);scrollbar-width:none}
+.chat-chips::-webkit-scrollbar{display:none}
+.chat-chips button{flex:none;height:28px;padding:0 11px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--muted);font:500 11.5px/1 "Microsoft YaHei",sans-serif;cursor:pointer;white-space:nowrap;transition:border-color .2s,color .2s}
+.chat-chips button:hover{border-color:var(--blue);color:var(--blue)}
+.chat-foot{flex:none;display:flex;align-items:center;gap:8px;padding:9px 12px;border-top:1px solid var(--line);background:#fff}
+.chat-foot input{flex:1;min-width:0;height:38px;border:1.5px solid var(--ink);border-radius:999px;padding:0 14px;font:400 13px/1 "Microsoft YaHei","PingFang SC",sans-serif;background:var(--bg);color:var(--ink);outline:none;transition:border-color .2s,box-shadow .2s}
+.chat-foot input:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(61,116,214,.16)}
+.chat-foot button{flex:none;width:38px;height:38px;border-radius:50%;border:1.5px solid var(--ink);background:var(--blue);color:#fff;font-size:15px;cursor:pointer;display:grid;place-items:center;transition:transform .2s,background .2s}
+.chat-foot button:hover{transform:translateY(-1px);background:var(--blue-d)}
+.chat-note{flex:none;font-size:10px;color:var(--soft);text-align:center;padding:0 0 7px;background:#fff}
+.chip.btn{cursor:pointer;pointer-events:auto;font-family:inherit}
+@media (max-width:600px){.chat-panel{right:10px;bottom:74px;width:calc(100vw - 20px);height:min(548px,calc(100vh - 96px))}.chat-fab{right:14px;bottom:14px;height:44px;padding:0 15px 0 12px;font-size:13px}}
+
+@media print{.chat-fab,.chat-panel{display:none !important}}
 </style>
 <noscript><style>
 #intro{display:none} body{overflow:auto} .reveal,.reveal-media{opacity:1;transform:none}
@@ -871,6 +911,7 @@ body.ready .loop path{animation-play-state:running}
           <a class="chip" href="https://github.com/cilin-dash/mj-xiangqi" target="_blank" rel="noopener"><i>↗</i>MJ 象棋源码</a>
           <a class="chip" href="portfolio.pdf" target="_blank" rel="noopener"><i>↗</i>作品集 PDF</a>
           <a class="chip" href="#" data-copy="gz070868@163.com"><i>⧉</i>复制邮箱</a>
+<a class="chip btn" href="#" id="openChat"><i>✦</i>问问小吴</a>
         </div>
       </div>
     </div>
@@ -1051,5 +1092,225 @@ body.ready .loop path{animation-play-state:running}
     $$('[data-count]').forEach(function(el){ el.dataset.fixed = '1'; el.textContent = el.dataset.count; });
   });
 </script>
+
+<!-- 小吴问答（本地知识库 chatbot） -->
+<button class="chat-fab" id="chatFab" type="button" aria-controls="chatPanel" aria-expanded="false" title="问问小吴：项目、实习、技术、联系方式">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.3 8.6 8.6 0 0 1-3.7-.8L3 20.5l1.5-4.8A8.3 8.3 0 0 1 4 11.5 8.4 8.4 0 0 1 12.5 3 8.4 8.4 0 0 1 21 11.5z"/></svg>
+  问问小吴 <i></i>
+</button>
+<section class="chat-panel" id="chatPanel" role="dialog" aria-label="小吴问答">
+  <div class="chat-head">
+    <span class="av">吴</span>
+    <div class="tt"><b>小吴 · 作品集助手</b><span>回答来自本页内容 · 本地知识库，不联网</span></div>
+    <button class="chat-x" id="chatClose" type="button" aria-label="关闭">✕</button>
+  </div>
+  <div class="chat-body" id="chatBody" aria-live="polite"></div>
+  <div class="chat-chips" id="chatChips"></div>
+  <form class="chat-foot" id="chatForm" autocomplete="off">
+    <input id="chatInput" type="text" maxlength="120" placeholder="问问项目、实习、技术、联系方式…" aria-label="输入问题"/>
+    <button type="submit" aria-label="发送">↑</button>
+  </form>
+  <div class="chat-note">离线小助手 · 答案与作品集同步 · 答不好直接发邮件给我</div>
+</section>
+<script>
+(function(){
+  var KB = [
+    {k:['你是谁','介绍','自我介绍','关于你','吴政鸿','名字','哪位','who are you','who'],
+     a:'我是吴政鸿，北京邮电大学计算机学院 2026 级本科生（大一），计算机类专业，方向是 AI 应用与智能体。做过 5 个从 0 到 1 的产品：AdLab（团队项目负责人）、LookRoom、WallDive、hLime、MJ 象棋。'},
+    {k:['项目','作品','做过什么','哪些产品','五个','5个','portfolio','projects','五个项目','作品集'],
+     a:'五个项目，从团队到独立都有：\n· AdLab —— 跨境电商广告生成与分析助手（负责人，3 人团队，北京市区域赛一等奖）\n· LookRoom —— Windows AI 换衣间（独立开发，v1.2.1）\n· WallDive —— Steam 创意工坊壁纸下载 / 解包工具（独立开发，Windows v1.0.0）\n· hLime —— Android 单屏待办 App（独立开发，1.0 → 1.4）\n· MJ 象棋 —— 手机里的中国象棋（独立开发，v2.1.0）\n想先看哪一个？直接问我项目名就行。'},
+    {k:['实习','可实习','到岗','时间','什么时候','寒假','多久','几周','internship','available'],
+     a:'可实习时间：2027.01.16 – 2027.02.26，寒假全职，北京到岗，约 6 周。我人在北京海淀。'},
+    {k:['技术','技能','会什么','能力','技术栈','stack','擅长','用什么'],
+     a:'分四块：\n· 内容与设计：剪映、Photoshop，AI 图像 / 视频创作（即梦、ComfyUI）\n· AI 应用：提示词与结构化输出、检索增强、工具调用与智能体编排、效果评测\n· 开发：C 语言（在修），能用 AI 编程工具把需求做成可运行原型、独立上线；正在补 Python 与后端\n· 产品方法：用户调研 → 需求分析 → PRD 与原型 → 指标设计 → 上线复盘迭代'},
+    {k:['adlab','广告','跨境','跨境电商','广告助手','广告生成','投放','复盘','roas','ctr','cpa'],
+     a:'AdLab · 跨境电商广告生成与分析助手：我是项目负责人，3 人团队。核心设计是「可信」——7 个字段全部标注来源、卖点逐条可追溯；CTR / CVR / CPC / CPA / ROAS 由规则引擎按公式计算，模型只负责解释；缺数据就显式写「无法计算」；复盘 2.9 秒返回。2026.11 拿到第二届全国人工智能应用创新大赛北京市区域赛一等奖，正在备战国赛，作品已申请学校雏雁计划。在线体验：adlab.top，账号 judge，密码 AdLab2026。',
+     links:[['在线体验 adlab.top','https://adlab.top'],['团队源码','https://github.com/crisfeng0309-ux/Ai-project']]},
+    {k:['lookroom','换衣','试衣','试衣间','换装','换脸','学穿搭'],
+     a:'LookRoom AI 换衣间：独立开发的 Windows 桌面应用（v1.2.1）。输入人物照片 + 服饰图，选图像模型（Seedream / Gemini / OpenAI 可切换），生成保留面容、姿态与光影的换装图；另有换脸、衣橱、作品四条路径。人物、服饰、作品与 API Key 全部只留在本机，没有账号、没有遥测。',
+     links:[['下载便携版 v1.2.1','https://github.com/cilin-dash/lookroom/releases/download/v1.2.1/LOOKROOM-1.2.1-win64.zip'],['源码','https://github.com/cilin-dash/lookroom']]},
+    {k:['walldive','壁纸','创意工坊','steam','repkg','steamcmd','wallpaper'],
+     a:'WallDive · 壁纸工坊：独立开发的 Windows 桌面工具（v1.0.0）。三层结构——零依赖 Node 本地服务 + 静态前端 + C# WinForms/WebView2 宿主；打通 steamcmd 下载、RePKG 解包、壁纸库、导出四块。数据、下载、导出都只在本机，不联网也能浏览、预览、导出已有壁纸。',
+     links:[['源码与 README','https://github.com/cilin-dash/walldive']]},
+    {k:['hlime','待办','日程','todo','提醒','时间管理'],
+     a:'hLime · 手机里的待办：独立开发，Android 原生（Kotlin + Jetpack Compose），从 0 到 1 打完 1.0 → 1.4 五个安装包。一屏三段（高 / 中 / 低），有时间的按时刻排、到点发通知，做完划掉；没有账号、不联网，数据只存在手机私有目录的 hlime.json，只打 arm64-v8a。',
+     links:[['源码','https://github.com/cilin-dash/hlime'],['下载 APK 1.4','https://github.com/cilin-dash/hlime/raw/main/dist/hLime-1.4-arm64-debug.apk']]},
+    {k:['mj','象棋','中国象棋','xiangqi','下棋'],
+     a:'MJ 象棋 · 手机里的中国象棋：独立开发，Android App v2.1.0，整包 1.2 MB。单屏棋盘、纯平台 API、不引 Compose，内置四档棋力引擎（1–4 层，120 ms–1.2 s），悔棋、和棋、提示、认输、重开齐全；可以填 OpenAI 兼容接口接大模型下棋，不填也能玩。有在线试玩版。',
+     links:[['在线试玩','https://cilin-dash.github.io/mj-xiangqi/'],['下载 APK 2.1.0','https://github.com/cilin-dash/mj-xiangqi/releases/download/v2.1.0/MJ-Xiangqi-2.1.0.apk']]},
+    {k:['奖','获奖','一等奖','比赛','大赛','国赛','鸿雁','荣誉','award','竞赛'],
+     a:'第二届全国人工智能应用创新大赛 · 北京市区域赛一等奖（2026.11，团队负责人），目前正在备战国赛；作品已申请学校雏雁计划。2027 年 4–5 月还会参加鸿雁杯。',
+     links:[['AdLab 项目','https://github.com/crisfeng0309-ux/Ai-project']]},
+    {k:['理念','为什么','定位','想做什么','追求','原则','动机','目标','理想'],
+     a:'一句话：把模型，做成能用的产品。比起把模型分数刷高，我更在意它能不能被真实的人用起来。所以我的项目都围绕「可信」和「可核验」：卖点标来源、指标由规则算、缺数据写「无法计算」、结论能被复核。下一步想进真实的 AI 应用团队，做能被人每天用到的工具。'},
+    {k:['联系','邮箱','邮件','微信','电话','怎么找','合作','contact','email'],
+     a:'最快的是邮件：gz070868@163.com。代码都在 GitHub（github.com/cilin-dash），作品集 PDF 也可以直接下载。',
+     links:[['发邮件','mailto:gz070868@163.com'],['GitHub','https://github.com/cilin-dash'],['作品集 PDF','portfolio.pdf']]},
+    {k:['团队','几个人','分工','合作','带队','负责人'],
+     a:'AdLab 是 3 人团队，我负责需求、流程设计与上线交付；其余四个项目（LookRoom、WallDive、hLime、MJ 象棋）都是我独立完成，从需求到上线。'},
+    {k:['大模型','llm','模型','agent','智能体','提示词','prompt','rag','检索','评测','微调','api'],
+     a:'我的大模型经验偏「应用落地」：提示词与结构化输出、检索增强、工具调用与智能体编排、效果评测；工程上做过 OpenAI 兼容接口接入、多模型切换（Seedream / Gemini / OpenAI）、超时或非法走法自动回落、Key 只留本机。MJ 象棋里大模型是可选项：不填也能玩，失败自动回落到内置引擎。'},
+    {k:['产品经理','产品方法','prd','需求','用户研究','调研','指标','产品思维','产品'],
+     a:'我修读产品经理导论，方法链是：用户调研（访谈、竞品）→ 需求分析（用户故事、优先级）→ 方案设计（PRD、原型）→ 指标设计（北极星、转化漏斗）→ 上线复盘。AdLab 就是按这套做的：访谈后把功能砍掉一半，从「功能越多越好」改成「可解释、可核验」。'},
+    {k:['优势','能带来','为什么选','值得','亮点','特长','强项','凭什么','为什么是你'],
+     a:'三件事：① 能交付——5 个能点开、能下载的项目，从 0 到 1 独立或带队做完；② 懂产品——会做用户访谈和取舍，不只会写代码；③ 上手快——能用 AI 编程工具把想法变成可运行原型。给我一个具体任务，我能自己拆、自己做完、自己验收。'},
+    {k:['实习经历','经历','工作经验','有没有实习','经验','空窗'],
+     a:'我没有正式的公司实习经历——这是我想补的第一段。但我有两个独立上线的成品、一个 3 人团队项目、5 个公开仓库，以及作品集里所有可验证的产出。要验证动手能力，我可以现场做 48 小时小任务。'},
+    {k:['现在','最近','下一步','接下来','规划','计划','未来'],
+     a:'眼下：把作品集和 5 个项目的 README 整理好，寒假找第一段 AI 应用开发实习；大一下开始补操作系统、数据库、分布式与 Python/后端。2027 年 4–5 月参加鸿雁杯，同时继续 AdLab 的国赛。'},
+    {k:['这个网站','这个页面','网页','站点','部署','github pages','静态','前端'],
+     a:'这个首页就是我的作品集：单个 HTML 文件 + 20 张 WebP，手写 CSS / JS，没有框架，托管在 GitHub Pages（cilin-dash.github.io/portfolio）。右下角这个小助手也是页面内置的本地知识库，不联网、不调大模型。'},
+    {k:['学校','大学','北邮','北京邮电','专业','年级','几年级','大一','学历','bupt'],
+     a:'北京邮电大学计算机学院，计算机类专业，2026 级本科在读（大一）。方向是 AI 应用与智能体。2026.09 入学，预计 2030.06 毕业。'},
+    {k:['英语','四级','cet','cet4','cet-4'],
+     a:'英语在备考大学英语四级（CET-4），能借助工具阅读英文技术文档与论文。'},
+    {k:['内容','视频','剪辑','审美','抖音','账号','爆款','创作'],
+     a:'内容线是我的审美来源：独立做过 AI 图像与视频创作，10+ 条作品、1 条爆款，也参与过学院宣传推文与创意素材制作；这条线现在主要用在 AdLab 的素材与封面判断上。这个作品集只放项目，不放社交媒体。'},
+    {k:['下载','pdf','简历','看作品','保存'],
+     a:'作品集 PDF 就是这一页的打印版（A4 纵向 7 页），也可以直接往下看五个项目。',
+     links:[['下载作品集 PDF','portfolio.pdf'],['GitHub','https://github.com/cilin-dash']]},
+    {k:['真实','数据','怎么验证','验证','可信','证据','能核对','靠谱'],
+     a:'所有数字都来自真实产出：AdLab 的复盘报告、版本对比、广告素材都是线上运行结果；LookRoom / WallDive / hLime / MJ 象棋的截图都是真实界面；源码和安装包都在 GitHub，能直接下载核对。'},
+    {k:['你好','hi','hello','在吗','嗨','哈喽'],
+     a:'你好，我是小吴的作品集助手。可以问我：做过哪些项目、实习时间、技术栈、AdLab 的奖项、怎么联系我。'},
+    {k:['助手','机器人','chatbot','谁做的','你是ai','你是机器人','ai助手'],
+     a:'这个问答助手是页面内置的本地知识库程序（关键词检索 + 预写好的答案），不联网、不调用大模型，所以不会编；内容都来自本页与各仓库 README。'}
+  ];
+  var CHIPS = ['你做过哪些项目？','实习时间？','AdLab 拿过什么奖？','会什么技术？','怎么联系？'];
+  var PROJ = {adlab:['adlab','跨境','广告'], lookroom:['lookroom','换衣','试衣','换脸'], walldive:['walldive','壁纸','steam','创意工坊'], hlime:['hlime','待办'], mj:['mj','象棋','xiangqi']};
+  var FALLBACK = {a:'这个问题我还没写好答案。你可以换个说法，或者试试：做过哪些项目、实习时间、技术栈、AdLab 的奖项、怎么联系我。也可以直接看下面对应的板块。', links:[['发邮件','mailto:gz070868@163.com'],['GitHub','https://github.com/cilin-dash']]};
+
+  var body = document.getElementById('chatBody');
+  var form = document.getElementById('chatForm');
+  var inp = document.getElementById('chatInput');
+  var fab = document.getElementById('chatFab');
+  var panel = document.getElementById('chatPanel');
+  var closeBtn = document.getElementById('chatClose');
+  var chipsBox = document.getElementById('chatChips');
+  if (!body || !form || !inp || !fab || !panel) return;
+  var lastProject = '';
+
+  function addMsg(who, text, links){
+    var m = document.createElement('div');
+    m.className = 'chat-msg ' + who;
+    var sp = document.createElement('span');
+    sp.textContent = text;
+    m.appendChild(sp);
+    if (links && links.length){
+      links.forEach(function(l){
+        var a = document.createElement('a');
+        a.className = 'lnk';
+        a.href = l[1];
+        a.target = l[1].indexOf('mailto:') === 0 ? '_self' : '_blank';
+        a.rel = 'noopener';
+        a.textContent = (l[1].indexOf('mailto:') === 0 ? '✉ ' : '↗ ') + l[0];
+        m.appendChild(a);
+      });
+    }
+    body.appendChild(m);
+    body.scrollTop = body.scrollHeight;
+    return m;
+  }
+  function norm(s){
+    return String(s || '').toLowerCase().replace(/[\s，。？！?!,.、；;：:"'“”‘’（）()「」《》~_\/\\-]/g, '');
+  }
+  function projectOf(nq){
+    for (var p in PROJ){ for (var i = 0; i < PROJ[p].length; i++){ if (nq.indexOf(PROJ[p][i]) >= 0) return p; } }
+    return '';
+  }
+  function scoreOf(text, nq){
+    var best = null, bestScore = 0;
+    KB.forEach(function(e){
+      var sc = 0;
+      (e.k || []).forEach(function(kw){
+        var k = norm(kw);
+        if (k && nq.indexOf(k) >= 0) sc += 1 + k.length * 0.7;
+      });
+      if (sc > bestScore){ best = e; bestScore = sc; }
+    });
+    return best;
+  }
+  function find(q, nq){
+    var e = scoreOf(q, nq);
+    if (!e && lastProject && nq.length <= 18){
+      var n2 = nq + (PROJ[lastProject] || []).join('');
+      e = scoreOf(q, n2);
+    }
+    return e;
+  }
+  var busy = false;
+  function ask(q){
+    q = String(q || '').trim();
+    if (!q || busy) return;
+    addMsg('me', q);
+    var nq = norm(q);
+    var pj = projectOf(nq);
+    if (pj) lastProject = pj;
+    busy = true;
+    var ty = document.createElement('div');
+    ty.className = 'chat-msg bot typing';
+    ty.innerHTML = '<i></i><i></i><i></i>';
+    body.appendChild(ty);
+    body.scrollTop = body.scrollHeight;
+    setTimeout(function(){
+      if (ty.parentNode) ty.parentNode.removeChild(ty);
+      var e = find(q, nq);
+      if (e){
+        addMsg('bot', e.a, e.links);
+        var p = projectOf(norm(e.a));
+        if (p) lastProject = p;
+      } else {
+        addMsg('bot', FALLBACK.a, FALLBACK.links);
+      }
+      busy = false;
+    }, 340 + Math.min(460, q.length * 14));
+  }
+  function openChat(focus){
+    panel.classList.add('open');
+    fab.setAttribute('aria-expanded', 'true');
+    if (!panel.dataset.seeded){
+      panel.dataset.seeded = '1';
+      addMsg('bot', '你好，我是小吴的作品集助手。可以问我：做过哪些项目、实习时间、技术栈、AdLab 的奖项、怎么联系我——答案都来自这一页。');
+    }
+    if (focus !== false) setTimeout(function(){ try { inp.focus(); } catch (e){} }, 240);
+  }
+  function closeChat(){
+    panel.classList.remove('open');
+    fab.setAttribute('aria-expanded', 'false');
+  }
+  fab.addEventListener('click', function(){ if (panel.classList.contains('open')) closeChat(); else openChat(); });
+  if (closeBtn) closeBtn.addEventListener('click', closeChat);
+  document.addEventListener('keydown', function(ev){ if (ev.key === 'Escape') closeChat(); });
+  document.addEventListener('click', function(ev){
+    if (!panel.classList.contains('open')) return;
+    if (panel.contains(ev.target) || fab.contains(ev.target)) return;
+    if (ev.target && ev.target.id === 'openChat') return;
+    closeChat();
+  });
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var v = inp.value;
+    if (!v.trim()) return;
+    inp.value = '';
+    ask(v);
+  });
+  CHIPS.forEach(function(t){
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = t;
+    b.addEventListener('click', function(){ ask(t); });
+    if (chipsBox) chipsBox.appendChild(b);
+  });
+  var opener = document.getElementById('openChat');
+  if (opener) opener.addEventListener('click', function(ev){ ev.preventDefault(); openChat(); });
+  var m = location.search.match(/[?&]chat=([^&]+)/);
+  if (m){
+    openChat(false);
+    var q = decodeURIComponent(m[1]);
+    if (q && q !== '1') setTimeout(function(){ ask(q); }, 600);
+  }
+})();
+</script>
+
 </body>
 </html>
