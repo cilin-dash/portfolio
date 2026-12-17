@@ -426,14 +426,16 @@ body.ready .loop path{animation-play-state:running}
 }
 
 /* ── 小吴问答（本地知识库 chatbot） ───────────────────────── */
-.chat-fab{position:fixed;right:22px;bottom:22px;z-index:80;display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 18px 0 14px;border:1.5px solid var(--ink);border-radius:999px;background:var(--blue);color:#fff;font:700 14px/1 "Microsoft YaHei","PingFang SC",sans-serif;cursor:pointer;box-shadow:5px 5px 0 rgba(27,27,31,.18);transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
+.chat-fab{position:fixed;right:22px;bottom:22px;z-index:80;display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 18px 0 9px;border:1.5px solid var(--ink);border-radius:999px;background:var(--blue);color:#fff;font:700 14px/1 "Microsoft YaHei","PingFang SC",sans-serif;cursor:pointer;box-shadow:5px 5px 0 rgba(27,27,31,.18);transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
 .chat-fab:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 rgba(27,27,31,.18)}
 .chat-fab svg{width:18px;height:18px;flex:none}
+.chat-fab .fav{width:27px;height:27px;border-radius:50%;object-fit:cover;border:1.5px solid rgba(255,255,255,.88);flex:none;display:block}
 .chat-fab i{width:7px;height:7px;border-radius:50%;background:var(--yellow);display:inline-block}
 .chat-panel{position:fixed;right:22px;bottom:84px;z-index:81;width:min(392px,calc(100vw - 28px));height:min(592px,calc(100vh - 110px));display:flex;flex-direction:column;background:var(--bg);border:1.5px solid var(--ink);border-radius:20px;overflow:hidden;box-shadow:10px 10px 0 rgba(61,116,214,.22);opacity:0;transform:translateY(14px) scale(.97);transform-origin:100% 100%;pointer-events:none;transition:opacity .24s var(--ease),transform .24s var(--ease)}
 .chat-panel.open{opacity:1;transform:none;pointer-events:auto}
 .chat-head{display:flex;align-items:center;gap:10px;padding:13px 14px;background:var(--blue);color:#fff;flex:none}
-.chat-head .av{width:36px;height:36px;border-radius:50%;background:var(--yellow);color:var(--ink);display:grid;place-items:center;font:700 17px/1 "Microsoft YaHei",sans-serif;flex:none}
+.chat-head .av{width:36px;height:36px;border-radius:50%;overflow:hidden;background:var(--yellow);flex:none;border:1.5px solid rgba(255,255,255,.88);box-shadow:0 0 0 1px rgba(0,0,0,.06)}
+.chat-head .av img{width:100%;height:100%;object-fit:cover;display:block}
 .chat-head .tt{flex:1;min-width:0}
 .chat-head .tt b{display:block;font-size:14px;line-height:1.2;letter-spacing:.01em}
 .chat-head .tt span{display:block;font-size:10.5px;opacity:.8;margin-top:3px}
@@ -1095,12 +1097,12 @@ body.ready .loop path{animation-play-state:running}
 
 <!-- 小吴问答（本地知识库 chatbot） -->
 <button class="chat-fab" id="chatFab" type="button" aria-controls="chatPanel" aria-expanded="false" title="问问小吴：项目、实习、技术、联系方式">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.3 8.6 8.6 0 0 1-3.7-.8L3 20.5l1.5-4.8A8.3 8.3 0 0 1 4 11.5 8.4 8.4 0 0 1 12.5 3 8.4 8.4 0 0 1 21 11.5z"/></svg>
+  <img class="fav" src="assets/avatar.jpg" alt="" aria-hidden="true" loading="eager"/>
   问问小吴 <i></i>
 </button>
 <section class="chat-panel" id="chatPanel" role="dialog" aria-label="小吴问答">
   <div class="chat-head">
-    <span class="av">吴</span>
+    <span class="av"><img src="assets/avatar.jpg" alt="吴政鸿" loading="eager"/></span>
     <div class="tt"><b>小吴 · 作品集助手</b><span>回答来自本页内容 · 本地知识库，不联网</span></div>
     <button class="chat-x" id="chatClose" type="button" aria-label="关闭">✕</button>
   </div>
