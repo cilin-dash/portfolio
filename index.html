@@ -450,9 +450,9 @@ body.ready .loop path{animation-play-state:running}
 .chat-msg.bot.typing i:nth-child(2){animation-delay:.15s}
 .chat-msg.bot.typing i:nth-child(3){animation-delay:.3s}
 @keyframes chatDot{0%,60%,100%{transform:translateY(0);opacity:.45}30%{transform:translateY(-4px);opacity:1}}
-.chat-chips{flex:none;display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;padding:8px 12px 6px;border-top:1px solid var(--line);scrollbar-width:none}
+.chat-chips{flex:none;display:flex;flex-wrap:wrap;gap:6px;overflow:visible;padding:8px 12px 4px;border-top:1px solid var(--line)}
 .chat-chips::-webkit-scrollbar{display:none}
-.chat-chips button{flex:none;height:28px;padding:0 11px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--muted);font:500 11.5px/1 "Microsoft YaHei",sans-serif;cursor:pointer;white-space:nowrap;transition:border-color .2s,color .2s}
+.chat-chips button{flex:none;height:27px;padding:0 10px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--muted);font:500 11px/1 "Microsoft YaHei",sans-serif;cursor:pointer;white-space:nowrap;transition:border-color .2s,color .2s}
 .chat-chips button:hover{border-color:var(--blue);color:var(--blue)}
 .chat-foot{flex:none;display:flex;align-items:center;gap:8px;padding:9px 12px;border-top:1px solid var(--line);background:#fff}
 .chat-foot input{flex:1;min-width:0;height:38px;border:1.5px solid var(--ink);border-radius:999px;padding:0 14px;font:400 13px/1 "Microsoft YaHei","PingFang SC",sans-serif;background:var(--bg);color:var(--ink);outline:none;transition:border-color .2s,box-shadow .2s}
