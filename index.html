@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>吴政鸿 · 作品集 | AI 应用开发</title>
-<meta name="description" content="吴政鸿的个人作品集：AI 应用开发方向。LookRoom AI 换衣间、AdLab 跨境电商广告助手、hLime Android 待办。">
+<meta name="description" content="吴政鸿的个人作品集：AI 应用开发方向。AdLab 跨境电商广告助手、具身智能 Skills、北京高校 OPC 社区网站、LookRoom AI 换衣间、WallDive、hLime、MJ 象棋。">
 <meta property="og:title" content="吴政鸿 · 作品集">
 <meta property="og:description" content="把模型，做成能用的产品。">
 <meta property="og:type" content="website">
@@ -281,6 +281,23 @@ body.ready .loop path{animation-play-state:running}
 .ribbon b{font-family:var(--display);font-size:11px;letter-spacing:.18em;background:var(--ink);color:#fff;padding:4px 10px;border-radius:999px}
 .disc img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;filter:saturate(1.05) contrast(1.02)}
 .disc .sticker{z-index:2}
+/* ============ 具身 Skills ============ */
+.sk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sk{background:#fff;border:1.5px solid var(--ink);border-radius:18px;padding:18px 18px 13px;display:flex;flex-direction:column;box-shadow:8px 9px 0 rgba(61,116,214,.12);min-width:0}
+.sk-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:7px}
+.sk-no{font-family:var(--script);font-size:30px;line-height:1;color:var(--blue)}
+.sk-ico{font-size:22px;line-height:1}
+.sk-name{font-size:19px;font-weight:800;line-height:1.25;letter-spacing:-.01em}
+.sk-slug{align-self:flex-start;margin-top:5px;font-family:var(--mono);font-size:10.5px;color:var(--muted);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+.sk-line{margin-top:9px;font-size:12.5px;line-height:1.62;color:#3A3D45}
+.sk-line b{color:var(--ink)}
+.sk-flow{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin-top:12px}
+.sk-flow span{font-size:10.5px;font-weight:700;line-height:1;padding:5px 8px;border-radius:999px;background:var(--blue-p);color:var(--blue-d);white-space:nowrap}
+.sk-flow i{font-style:normal;color:var(--soft);font-size:10px}
+.sk-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;padding-top:9px;border-top:1px solid var(--line);font-size:10px;color:var(--muted);letter-spacing:.02em}
+.sk-low{margin-top:22px}
+.sk-low .pj-side h4{margin-bottom:6px}
+@media (max-width:980px){.sk-grid{grid-template-columns:1fr;gap:14px}}
 @media (max-width:980px){
   .pj-main{grid-template-columns:1fr;gap:20px}
   .pj-row{grid-template-columns:1fr;gap:20px}
@@ -422,7 +439,20 @@ body.ready .loop path{animation-play-state:running}
   .about .quote{font-size:11px !important;padding:8px 12px !important}
   .linkwall{gap:6px !important}
   .linkwall .lbl{font-size:8.5px !important}
-  figure,.frame,.ribbon,.quote,.demo,.files,.info-grid,.skills,.shots3{break-inside:avoid}
+  .sk-grid{grid-template-columns:repeat(3,1fr) !important;gap:9px !important}
+  .sk{padding:9px 11px 8px !important;border-radius:12px !important;box-shadow:5px 6px 0 rgba(61,116,214,.12) !important}
+  .sk-no{font-size:22px !important}
+  .sk-ico{font-size:15px !important}
+  .sk-name{font-size:14.5px !important}
+  .sk-slug{font-size:8.5px !important;margin-top:3px !important;padding:0 4px !important}
+  .sk-line{font-size:10.5px !important;line-height:1.55 !important;margin-top:6px !important}
+  .sk-flow{margin-top:7px !important;gap:3px 5px !important}
+  .sk-flow span{font-size:8.5px !important;padding:3px 6px !important}
+  .sk-flow i{font-size:8px !important}
+  .sk-meta{font-size:8.5px !important;margin-top:7px !important;padding-top:6px !important}
+  .sk-low{margin-top:11px !important}
+  .sk-low .pj-side{gap:8px !important}
+  figure,.frame,.ribbon,.quote,.demo,.files,.info-grid,.skills,.shots3,.sk,.sk-grid{break-inside:avoid}
 }
 
 /* ── 小吴问答（本地知识库 chatbot） ───────────────────────── */
@@ -492,7 +522,7 @@ body.ready .loop path{animation-play-state:running}
   <div class="mid" id="band-title">01 · 封面</div>
   <div class="line"></div>
   <div class="side r">
-    <span class="pageno"><span id="pageno">01</span><small>/<span id="ptotal">07</span></small></span>
+    <span class="pageno"><span id="pageno">01</span><small>/<span id="ptotal">09</span></small></span>
     <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
       <path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>
     </svg>
@@ -521,7 +551,7 @@ body.ready .loop path{animation-play-state:running}
       </svg>
     </h1>
     <div class="a" style="--d:.36s"><h2 class="title">个人<span class="marker">&lt;作品集&gt;</span></h2></div>
-    <p class="hero-en a" style="--d:.46s">我是吴政鸿，北京邮电大学计算机类 2026 级本科生。<br>做过五个从 0 到 1 的产品：带三人团队做完的跨境广告助手、能装进 Windows 的 AI 换衣间、把 Steam 创意工坊收进本地库的壁纸工具、一部只给自己用的 Android 待办，还有一部手机里的中国象棋 App。</p>
+    <p class="hero-en a" style="--d:.46s">我是吴政鸿，北京邮电大学计算机类 2026 级本科生。<br>做过七个从 0 到 1 的项目：带三人团队做完的跨境广告助手、给机器人写的三个具身智能 Skill、和同学组队做的社区网站、能装进 Windows 的 AI 换衣间、把 Steam 创意工坊收进本地库的壁纸工具、一部只给自己用的 Android 待办，还有一部手机里的中国象棋 App。</p>
     <div class="hero-meta a" style="--d:.56s">
       <span><svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 100-8 4 4 0 000 8zM4 20c0-3.4 3.6-6 8-6s8 2.6 8 6"/></svg>吴政鸿 · 北京邮电大学</span>
       <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>可实习 2027.01.16 – 02.26</span>
@@ -537,7 +567,7 @@ body.ready .loop path{animation-play-state:running}
 
   <div class="marquee hover-pause" aria-hidden="true">
     <div class="mq-track" id="mq">
-      <span>ADLAB <i>✦</i> 跨境广告助手 <i>✦</i> LOOKROOM <i>✦</i> AI 换衣间 <i>✦</i> WALLDIVE <i>✦</i> 壁纸工坊 <i>✦</i> HLIME <i>✦</i> 手机待办 <i>✦</i> MJXIANGQI <i>✦</i> 中国象棋 <i>✦</i> 产品方法 <i>✦</i> 前端与设计 <i>✦</i></span>
+      <span>ADLAB <i>✦</i> 跨境广告助手 <i>✦</i> SKILLS <i>✦</i> 具身智能 <i>✦</i> OPC 社区 <i>✦</i> 团队网站 <i>✦</i> LOOKROOM <i>✦</i> AI 换衣间 <i>✦</i> WALLDIVE <i>✦</i> 壁纸工坊 <i>✦</i> HLIME <i>✦</i> 手机待办 <i>✦</i> MJXIANGQI <i>✦</i> 中国象棋 <i>✦</i> 产品方法 <i>✦</i> 前端与设计 <i>✦</i></span>
     </div>
   </div>
 </section>
@@ -601,15 +631,142 @@ body.ready .loop path{animation-play-state:running}
   </div>
 </section>
 
-<!-- ======================= 03 LookRoom ======================= -->
-<section class="panel proj" id="lookroom" data-no="03" data-band="03 · LookRoom">
+<!-- ======================= 03 具身智能 Skills ======================= -->
+<section class="panel proj" id="skills" data-no="03" data-band="03 · 具身智能 Skills">
+  <div class="float ellipse" style="left:-56px;top:10%;width:170px;height:86px;opacity:.85;--fx:-16;--fy:10;--sy:.18"></div>
+  <div class="float spark" style="right:5%;top:14%;--fx:18;--fy:-10;--sy:-.18"></div>
+  <div class="wrap">
+    <div class="pj-head reveal">
+      <span class="pnum">02</span>
+      <h2 class="pj-title" style="font-size:clamp(26px,3vw,42px)">具身智能 Skills · 给机器人写三份作业指导书</h2>
+      <p class="pj-sub">基于 PhanthyMotus · 装配防错 / 仪表巡检 / 设备故障预检 —— 3 个可安装的 Skill · 独立开发</p>
+      <div class="pj-tags">
+        <span class="chip" style="background:var(--yellow);border-color:var(--ink)">独立开发</span>
+        <span class="chip">PhanthyMotus Agent Core</span>
+        <span class="chip">3 个 Skill</span>
+        <span class="chip">显式状态机</span>
+        <span class="chip">该停就停 · 不替人做决定</span>
+      </div>
+    </div>
+
+    <div class="sk-grid reveal">
+      <article class="sk">
+        <div class="sk-top"><span class="sk-no">01</span><span class="sk-ico">🔧</span></div>
+        <h3 class="sk-name">装配工位防错指导</h3>
+        <code class="sk-slug">assembly-step-guide</code>
+        <p class="sk-line">按 SOP 一次只教一步；说「请检查」就拍照核对——<b>没通过不进入下一步</b>，看不清就转人工。</p>
+        <div class="sk-flow"><span>播报本步</span><i>→</i><span>视觉核对</span><i>→</i><span>通过放行</span><i>→</i><span>清单收尾</span></div>
+        <div class="sk-meta"><span>3 个工具</span><span>instruction 3,876 字</span><span>107 项自检</span></div>
+      </article>
+      <article class="sk">
+        <div class="sk-top"><span class="sk-no">02</span><span class="sk-ico">🌡️</span></div>
+        <h3 class="sk-name">数字仪表巡检与复测预警</h3>
+        <code class="sk-slug">digital-meter-inspection</code>
+        <p class="sk-line">读一次不算数：先 OCR 认表，再多帧读数、独立复测，超阈值才报——<b>报告里带证据</b>。</p>
+        <div class="sk-flow"><span>OCR 认表</span><i>→</i><span>多帧一致</span><i>→</i><span>独立复测</span><i>→</i><span>阈值 + 报告</span></div>
+        <div class="sk-meta"><span>4 个工具</span><span>instruction 7,324 字</span><span>12 个单测</span></div>
+      </article>
+      <article class="sk">
+        <div class="sk-top"><span class="sk-no">03</span><span class="sk-ico">🧰</span></div>
+        <h3 class="sk-name">设备故障预检与维修工单草拟</h3>
+        <code class="sk-slug">equipment-fault-precheck-workorder</code>
+        <p class="sk-line">先问「有没有危险」，再做非接触观察；只出一张<b>未提交的工单草稿</b>，必须人来确认。</p>
+        <div class="sk-flow"><span>危险分级</span><i>→</i><span>核实设备</span><i>→</i><span>非接触观察</span><i>→</i><span>草稿待确认</span></div>
+        <div class="sk-meta"><span>6 个工具</span><span>instruction 13,698 字</span><span>4 类终态</span></div>
+      </article>
+    </div>
+
+    <div class="pj-main sk-low">
+      <div class="pj-side reveal">
+        <div><h4>我做了什么</h4><ul>
+          <li>给 PhanthyMotus（agent-core）写了 3 个 Skill：每份都有<b>一句话触发描述 + instruction</b>（3,876 / 7,324 / 13,698 字）+ 依赖工具声明 + JSON 负载，在「我的技能」里创建、安装、激活即可用。</li>
+          <li>把流程写成<b>显式状态机</b>：装配「核对通过才放行」、巡检「多帧一致 → 独立复测 → 阈值」、预检 <code>TRIAGE → IDENTIFY → CLARIFY → OBSERVE → REVIEW → CONFIRM → END</code> —— 看不清、超时、危险都有明确出口。</li>
+          <li>用脚本验收：装配 <code>validate.py</code> 107 项检查全过；仪表引擎 <b>12 个单测</b>全过；工单草稿有 <code>workorder.schema.json</code> + ready / emergency 两份样例。</li>
+        </ul></div>
+      </div>
+      <div class="pj-side reveal">
+        <div><h4>取舍与边界</h4><ul>
+          <li><b>不会就不做</b>：三个 Skill 只做「指导 / 巡检 / 预检与草拟」，不维修、不断电、不替人签字。</li>
+          <li><b>不猜数据</b>：缺 OCR 读数、看不清画面或置信度不够，就写「无法确认」，不编一个看起来合理的值。</li>
+          <li><b>该停就停</b>：危险、反复出错、用户犹豫 → 明确转人工或留下未提交草稿，不硬往下走。</li>
+        </ul></div>
+        <div><h4>仓库里的文件</h4><ul class="files">
+          <li><code>assembly-step-guide/</code><span>装配防错：skill.json · 指令 · validate.py · 对话仿真</span></li>
+          <li><code>digital-meter-inspection/</code><span>仪表巡检：SKILL.md · 引擎脚本 · 12 个单测</span></li>
+          <li><code>equipment-fault-precheck-workorder/</code><span>设备预检：motus-skill.json · instruction · 工单 Schema · 样例</span></li>
+        </ul></div>
+        <div class="pj-links">
+          <a class="chip a" href="https://github.com/cilin-dash/phanthymotus-skills" target="_blank" rel="noopener"><i>↗</i>源码 · phanthymotus-skills</a>
+          <a class="chip a" href="https://github.com/cilin-dash/phanthymotus-skills#readme" target="_blank" rel="noopener"><i>↗</i>README · 怎么装</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="ribbon reveal"><b>共同点</b><span>每个 Skill 都先写清「什么时候用、不做什么、什么时候停」—— 让模型照着做，而不是自由发挥。</span></div>
+  </div>
+</section>
+
+<!-- ======================= 04 北京高校 OPC 社区 ======================= -->
+<section class="panel proj" id="opc" data-no="04" data-band="04 · OPC 社区">
+  <div class="float ellipse" style="right:-46px;top:5%;width:150px;height:76px;opacity:.85;--fx:18;--fy:10;--sy:-.2"></div>
+  <div class="float spark" style="left:4%;top:18%;--fx:-18;--fy:-10;--sy:.2"></div>
+  <div class="wrap">
+    <div class="pj-head reveal">
+      <span class="pnum">03</span>
+      <h2 class="pj-title">北京高校 OPC 社区 · 和团队一起做的社区网站</h2>
+      <p class="pj-sub">把「从实际任务到可验证的作品」做成一个能逛的网站。—— 首期 FDE 公益实训课第 1 组 · 团队协作 · 2026.12</p>
+      <div class="pj-tags">
+        <span class="chip" style="background:var(--yellow);border-color:var(--ink)">团队项目</span>
+        <span class="chip">21 个页面</span>
+        <span class="chip">个人 / 企业双端</span>
+        <span class="chip">FastGPT 问答</span>
+        <span class="chip">静态站点 · 可离线预览</span>
+      </div>
+    </div>
+
+    <div class="pj-main">
+      <figure class="reveal-media">
+        <div class="frame"><img src="assets/opc-home.webp" alt="北京高校 OPC 社区网站首页"></div>
+        <figcaption class="figcap"><span class="ctag">首页</span>白底黑字 + 暗红强调：先讲清「社区能给我什么」，再把人带到实训、作品、岗位。</figcaption>
+      </figure>
+      <div class="pj-side reveal">
+        <div><h4>我们做了什么</h4><ul>
+          <li>和同学组队（首期 FDE 公益实训课第 1 组），从访谈、产品设计到开发与验收：<b>21 个页面</b>，白底黑字、暗红强调。</li>
+          <li>把社区拆成四件事：看社区、学实训、看作品与人、找实习或合作 —— 个人 / 企业两个工作台各走一遍完整流程。</li>
+          <li>「问问 OPC」用 FastGPT 画布按四类问题（岗位 / 作品点赞 / 伙伴合作 / 社区实训）读站内数据再回答，答案带可核对的详情入口。</li>
+        </ul></div>
+        <div><h4>取舍与边界</h4><ul>
+          <li>演示数据与真实评价分开：作品点赞分个人与单位，但都是样例，不冒充企业评价。</li>
+          <li>个人 / 企业工作台只在本地状态里演练；不接真实账号、投递和简历原件。</li>
+          <li>整站是静态 HTML + 一份 <code>catalog.json</code>；改一条数据、重新 build，网页和问答一起更新。</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <div class="pj-row">
+      <figure class="reveal-media">
+        <div class="frame"><img src="assets/opc-works.webp" alt="北京高校 OPC 社区 · 超级个体 作品与产品"></div>
+        <figcaption class="figcap"><span class="ctag">超级个体</span>作品与产品墙：按「作品 / 人物 / 实践 / 大赛」分区，可搜索、可点赞。</figcaption>
+      </figure>
+      <figure class="reveal-media" style="transition-delay:.1s">
+        <div class="frame"><img src="assets/opc-positions.webp" alt="北京高校 OPC 社区 · 实习岗位查询"></div>
+        <figcaption class="figcap"><span class="ctag">实习岗位</span>12 个岗位按技能 / 地点 / 单位查询，点开是详情；数据来自同一份 catalog.json。</figcaption>
+      </figure>
+    </div>
+
+    <div class="ribbon reveal"><b>验收</b><span>21 个页面全过 · 1366 / 390 / 320 三档屏幕检查 · 6 项 Node 检查 —— 和 FastGPT 工作流一起打包，别人拿去能换数据重跑。</span></div>
+  </div>
+</section>
+
+<!-- ======================= 05 LookRoom ======================= -->
+<section class="panel proj" id="lookroom" data-no="05" data-band="05 · LookRoom">
   <div class="float ellipse" style="right:-46px;top:5%;width:150px;height:76px;opacity:.85;--fx:18;--fy:10;--sy:-.2"></div>
   <div class="float spark" style="left:4%;top:18%;--fx:-18;--fy:-10;--sy:.2"></div>
   <div class="float spark blue" style="right:7%;bottom:14%;width:16px;height:16px;--fx:14;--fy:10;--sy:-.12"></div>
 
   <div class="wrap">
     <div class="pj-head reveal">
-      <span class="pnum">02</span>
+      <span class="pnum">04</span>
       <h2 class="pj-title">LookRoom AI 换衣间</h2>
       <p class="pj-sub">把喜欢的衣服，穿在自己身上。—— Windows 桌面端 v1.2.1 · 独立开发</p>
       <div class="pj-tags">
@@ -663,14 +820,14 @@ body.ready .loop path{animation-play-state:running}
 </section>
 
 <!-- ======================= 04 WallDive ======================= -->
-<section class="panel proj" id="walldive" data-no="04" data-band="04 · WallDive">
+<section class="panel proj" id="walldive" data-no="06" data-band="06 · WallDive">
   <div class="float ellipse" style="left:-46px;top:8%;width:150px;height:76px;opacity:.85;--fx:18;--fy:10;--sy:-.2"></div>
   <div class="float spark" style="right:5%;top:16%;--fx:18;--fy:-10;--sy:.2"></div>
   <div class="float spark blue" style="left:6%;bottom:12%;width:16px;height:16px;--fx:14;--fy:10;--sy:-.12"></div>
 
   <div class="wrap">
     <div class="pj-head reveal">
-      <span class="pnum">03</span>
+      <span class="pnum">05</span>
       <h2 class="pj-title">WallDive · 壁纸工坊</h2>
       <p class="pj-sub">把动态壁纸，收进本地库。—— Windows 桌面端 v1.0.0 · 独立开发</p>
       <div class="pj-tags">
@@ -724,13 +881,13 @@ body.ready .loop path{animation-play-state:running}
 </section>
 
 <!-- ======================= 05 hLime ======================= -->
-<section class="panel proj" id="hlime" data-no="05" data-band="05 · hLime">
+<section class="panel proj" id="hlime" data-no="07" data-band="07 · hLime">
   <div class="float ellipse" style="right:-30px;top:7%;width:160px;height:80px;opacity:.85;--fx:18;--fy:10;--sy:-.18"></div>
   <div class="float spark" style="left:5%;bottom:16%;--fx:-18;--fy:-10;--sy:.16"></div>
 
   <div class="wrap">
     <div class="pj-head reveal">
-      <span class="pnum">04</span>
+      <span class="pnum">06</span>
       <h2 class="pj-title">hLime · 手机里的待办</h2>
       <p class="pj-sub">一天一屏。选一天，把事排进时间，做完划掉。之外没有别的。—— 独立开发 · Android · 2026.12</p>
       <div class="pj-tags">
@@ -788,13 +945,13 @@ body.ready .loop path{animation-play-state:running}
 </section>
 
 <!-- ======================= 06 MJ象棋 ======================= -->
-<section class="panel proj" id="mjxiangqi" data-no="06" data-band="06 · MJ 象棋">
+<section class="panel proj" id="mjxiangqi" data-no="08" data-band="08 · MJ 象棋">
   <div class="float ellipse" style="left:-28px;top:8%;width:160px;height:80px;opacity:.85;--fx:-18;--fy:10;--sy:.18"></div>
   <div class="float spark" style="right:6%;bottom:18%;--fx:18;--fy:-10;--sy:-.16"></div>
 
   <div class="wrap">
     <div class="pj-head reveal">
-      <span class="pnum">05</span>
+      <span class="pnum">07</span>
       <h2 class="pj-title">MJ 象棋 · 手机里的中国象棋</h2>
       <p class="pj-sub">把网页版象棋做成一部「点开就是棋盘」的安卓 App：单屏、离线、有引擎，也能接大模型。—— 独立开发 · Android · 2026.12</p>
       <div class="pj-tags">
@@ -854,14 +1011,14 @@ body.ready .loop path{animation-play-state:running}
 </section>
 
 <!-- ======================= 07 关于我 ======================= -->
-<section class="panel about" id="about" data-no="07" data-band="07 · 关于我">
+<section class="panel about" id="about" data-no="09" data-band="09 · 关于我">
   <div class="float blob b2" style="left:auto;right:-260px;top:-170px;width:460px;height:460px;--fx:16;--fy:12;--sy:.1"></div>
   <div class="float spark" style="right:9%;bottom:24%;--fx:16;--fy:-10;--sy:-.14"></div>
   <div class="float ellipse about-float"></div>
 
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="kicker">07 / About</div>
+      <div class="kicker">09 / About</div>
       <h2 class="title" style="margin-top:10px">先做出来，<em>再</em>把它改对。</h2>
       <p class="sec-lead">比起把模型刷到更高的分数，我更在意它能不能被真实的人用起来——这也是我做每件东西的起点。</p>
     </div>
@@ -870,9 +1027,9 @@ body.ready .loop path{animation-play-state:running}
       <div class="disc-wrap reveal">
         <div class="disc"><img src="assets/avatar.jpg" alt="吴政鸿"><span class="sticker">AI 应用 · 2026</span></div>
         <div class="about-stats">
-          <div><b data-count="5">5</b><span>从 0 到 1 的产品</span></div>
+          <div><b data-count="7">7</b><span>个 0→1 的项目</span></div>
           <div><b data-count="1">1</b><span>项市级一等奖</span></div>
-          <div><b data-count="5">5</b><span>个公开仓库</span></div>
+          <div><b data-count="7">7</b><span>个公开仓库</span></div>
         </div>
         <div class="skills">
           <div class="skill"><b>内容与设计</b><span class="track"><i class="fill" style="--w:92%"></i></span><span class="lv">熟练</span></div>
@@ -886,7 +1043,7 @@ body.ready .loop path{animation-play-state:running}
       <div class="about-right reveal" style="transition-delay:.1s">
         <div class="bio">
           <p>我是吴政鸿，北京邮电大学<span class="hl">计算机类 2026 级</span>本科生（大一），方向是 AI 应用与智能体。产品经理导论在修，C 语言在修，Python 在学。</p>
-          <p>过去半年做了五件从 0 到 1 的事：一个人把 <b>LookRoom</b> 做成能安装的 Windows 桌面 AI 换衣间，把 <b>WallDive</b> 做成能从 Steam 创意工坊下载、解包、管理壁纸的 Windows 工具；和两位同学一起把 <b>AdLab</b> 做成可演示的智能体，拿到第二届全国人工智能应用创新大赛<b>北京市区域赛一等奖</b>；还给自己写了一部 Android 待办 <b>hLime</b>（1.0 → 1.4），以及一部安卓中国象棋 <b>MJ 象棋</b>（单屏 App + 内置引擎，可选大模型）。</p>
+          <p>过去半年做了七件从 0 到 1 的事：和两位同学一起把 <b>AdLab</b> 做成可演示的智能体，拿到第二届全国人工智能应用创新大赛<b>北京市区域赛一等奖</b>；给机器人写了三个具身智能 <b>Skill</b>（装配防错指导、数字仪表巡检、设备故障预检）；和同学组队做了一个 21 个页面的北京高校 <b>OPC</b> 社区网站；一个人把 <b>LookRoom</b> 做成能安装的 Windows 桌面 AI 换衣间，把 <b>WallDive</b> 做成能从 Steam 创意工坊下载、解包、管理壁纸的 Windows 工具；还给自己写了一部 Android 待办 <b>hLime</b>（1.0 → 1.4），以及一部安卓中国象棋 <b>MJ 象棋</b>（单屏 App + 内置引擎，可选大模型）。</p>
         </div>
 
         <dl class="info-grid">
@@ -897,7 +1054,7 @@ body.ready .loop path{animation-play-state:running}
           <div><dt>可实习</dt><dd>2027.01.16 – 2027.02.26</dd></div>
           <div><dt>邮箱</dt><dd><a href="mailto:gz070868@163.com">gz070868@163.com</a></dd></div>
           <div><dt>GitHub</dt><dd><a href="https://github.com/cilin-dash" target="_blank" rel="noopener">github.com/cilin-dash</a></dd></div>
-          <div><dt>仓库</dt><dd><a href="https://github.com/cilin-dash?tab=repositories" target="_blank" rel="noopener">portfolio · walldive · lookroom · hlime · mj-xiangqi</a></dd></div>
+          <div><dt>仓库</dt><dd><a href="https://github.com/cilin-dash?tab=repositories" target="_blank" rel="noopener">portfolio · phanthymotus-skills · opc-community · lookroom · walldive · hlime · mj-xiangqi</a></dd></div>
         </dl>
 
         <div class="quote reveal">我现在在补的是<b>工程底子</b>：把 LookRoom 的生成链路做成可评测、可复现的流程；下一步想进真实的 AI 应用团队，做能被人每天用的工具。</div>
@@ -907,6 +1064,9 @@ body.ready .loop path{animation-play-state:running}
           <a class="chip" href="https://github.com/cilin-dash" target="_blank" rel="noopener"><i>↗</i>GitHub · cilin-dash</a>
           <a class="chip" href="https://adlab.top" target="_blank" rel="noopener"><i>↗</i>AdLab 在线体验</a>
           <a class="chip" href="https://github.com/crisfeng0309-ux/Ai-project" target="_blank" rel="noopener"><i>↗</i>AdLab 源码</a>
+          <a class="chip" href="https://github.com/cilin-dash/phanthymotus-skills" target="_blank" rel="noopener"><i>↗</i>具身 Skills 源码</a>
+          <a class="chip" href="https://cilin-dash.github.io/opc-community/" target="_blank" rel="noopener"><i>↗</i>OPC 社区在线</a>
+          <a class="chip" href="https://github.com/cilin-dash/opc-community" target="_blank" rel="noopener"><i>↗</i>OPC 社区源码</a>
           <a class="chip" href="https://github.com/cilin-dash/lookroom" target="_blank" rel="noopener"><i>↗</i>LookRoom 源码</a>
           <a class="chip" href="https://github.com/cilin-dash/walldive" target="_blank" rel="noopener"><i>↗</i>WallDive 源码</a>
           <a class="chip" href="https://github.com/cilin-dash/hlime" target="_blank" rel="noopener"><i>↗</i>hLime 源码</a>
@@ -1118,9 +1278,9 @@ body.ready .loop path{animation-play-state:running}
 (function(){
   var KB = [
     {k:['你是谁','介绍','自我介绍','关于你','吴政鸿','名字','哪位','who are you','who'],
-     a:'我是吴政鸿，北京邮电大学计算机学院 2026 级本科生（大一），计算机类专业，方向是 AI 应用与智能体。做过 5 个从 0 到 1 的产品：AdLab（团队项目负责人）、LookRoom、WallDive、hLime、MJ 象棋。'},
-    {k:['项目','作品','做过什么','哪些产品','五个','5个','portfolio','projects','五个项目','作品集'],
-     a:'五个项目，从团队到独立都有：\n· AdLab —— 跨境电商广告生成与分析助手（负责人，3 人团队，北京市区域赛一等奖）\n· LookRoom —— Windows AI 换衣间（独立开发，v1.2.1）\n· WallDive —— Steam 创意工坊壁纸下载 / 解包工具（独立开发，Windows v1.0.0）\n· hLime —— Android 单屏待办 App（独立开发，1.0 → 1.4）\n· MJ 象棋 —— 手机里的中国象棋（独立开发，v2.1.0）\n想先看哪一个？直接问我项目名就行。'},
+     a:'我是吴政鸿，北京邮电大学计算机学院 2026 级本科生（大一），计算机类专业，方向是 AI 应用与智能体。做过 7 个从 0 到 1 的项目：AdLab（团队项目负责人）、三个具身智能 Skill、北京高校 OPC 社区网站（团队）、LookRoom、WallDive、hLime、MJ 象棋。'},
+    {k:['项目','作品','做过什么','哪些产品','七个','7个','portfolio','projects','七个项目','作品集','哪些'],
+     a:'七个项目，从团队到独立都有：\n· AdLab —— 跨境电商广告生成与分析助手（负责人，3 人团队，北京市区域赛一等奖）\n· 具身智能 Skills —— 基于 PhanthyMotus 的 3 个 Skill：装配工位防错指导 / 数字仪表巡检 / 设备故障预检与工单草拟（独立）\n· 北京高校 OPC 社区 —— 和同学组队做的社区网站（21 个页面，个人 / 企业双端，FastGPT 问答）\n· LookRoom —— Windows AI 换衣间（独立开发，v1.2.1）\n· WallDive —— Steam 创意工坊壁纸下载 / 解包工具（独立开发，Windows v1.0.0）\n· hLime —— Android 单屏待办 App（独立开发，1.0 → 1.4）\n· MJ 象棋 —— 手机里的中国象棋（独立开发，v2.1.0）\n想先看哪一个？直接问我项目名就行。'},
     {k:['实习','可实习','到岗','时间','什么时候','寒假','多久','几周','internship','available'],
      a:'可实习时间：2027.01.16 – 2027.02.26，寒假全职，北京到岗，约 6 周。我人在北京海淀。'},
     {k:['技术','技能','会什么','能力','技术栈','stack','擅长','用什么'],
@@ -1140,6 +1300,12 @@ body.ready .loop path{animation-play-state:running}
     {k:['mj','象棋','中国象棋','xiangqi','下棋'],
      a:'MJ 象棋 · 手机里的中国象棋：独立开发，Android App v2.1.0，整包 1.2 MB。单屏棋盘、纯平台 API、不引 Compose，内置四档棋力引擎（1–4 层，120 ms–1.2 s），悔棋、和棋、提示、认输、重开齐全；可以填 OpenAI 兼容接口接大模型下棋，不填也能玩。有在线试玩版。',
      links:[['在线试玩','https://cilin-dash.github.io/mj-xiangqi/'],['下载 APK 2.1.0','https://github.com/cilin-dash/mj-xiangqi/releases/download/v2.1.0/MJ-Xiangqi-2.1.0.apk']]},
+    {k:['skill','skills','具身','机器人','装配','防错','仪表','巡检','预检','工单','phanthymotus','技能'],
+     a:'具身智能 Skills：我基于 PhanthyMotus（agent-core）写了 3 个可安装的 Skill，每个都是「一句话触发描述 + instruction + 依赖工具 + 自检」：\n· 装配工位防错指导（assembly-step-guide）—— 按 SOP 一次只教一步，说「请检查」就拍照核对，没通过不进入下一步；3 个工具，instruction 3,876 字，validate.py 107 项自检全过。\n· 数字仪表巡检与复测预警（digital-meter-inspection）—— OCR 认表 → 多帧一致 → 独立复测 → 阈值预警 + 证据报告；4 个工具，instruction 7,324 字，12 个单测通过。\n· 设备故障预检与维修工单草拟（equipment-fault-precheck-workorder）—— 先筛危险信号，再核实设备、非接触观察，只出一张未提交的工单草稿；6 个工具，instruction 13,698 字，4 类终态。\n共同点：该停就停、不猜数据、不替人做决定。',
+     links:[['源码 · phanthymotus-skills','https://github.com/cilin-dash/phanthymotus-skills'],['安装说明','https://github.com/cilin-dash/phanthymotus-skills#readme']]},
+    {k:['opc','社区','fastgpt','fde','实训','社区网站','团队网站'],
+     a:'北京高校 OPC 社区网站：首期 FDE 公益实训课第 1 组，和同学组队做的社区网站，21 个页面——社区介绍、人才培养、超级个体（作品与人物）、就业创业，还有个人 / 企业双端工作台；「问问 OPC」用 FastGPT 画布按四类问题读站内数据再回答。白底黑字 + 暗红强调，整站静态 HTML + 一份 catalog.json，可离线预览。',
+     links:[['源码 · opc-community','https://github.com/cilin-dash/opc-community'],['在线逛逛','https://cilin-dash.github.io/opc-community/']]},
     {k:['奖','获奖','一等奖','比赛','大赛','国赛','鸿雁','荣誉','award','竞赛'],
      a:'第二届全国人工智能应用创新大赛 · 北京市区域赛一等奖（2026.11，团队负责人），目前正在备战国赛；作品已申请学校雏雁计划。2027 年 4–5 月还会参加鸿雁杯。',
      links:[['AdLab 项目','https://github.com/crisfeng0309-ux/Ai-project']]},
@@ -1149,17 +1315,17 @@ body.ready .loop path{animation-play-state:running}
      a:'最快的是邮件：gz070868@163.com。代码都在 GitHub（github.com/cilin-dash），作品集 PDF 也可以直接下载。',
      links:[['发邮件','mailto:gz070868@163.com'],['GitHub','https://github.com/cilin-dash'],['作品集 PDF','portfolio.pdf']]},
     {k:['团队','几个人','分工','合作','带队','负责人'],
-     a:'AdLab 是 3 人团队，我负责需求、流程设计与上线交付；其余四个项目（LookRoom、WallDive、hLime、MJ 象棋）都是我独立完成，从需求到上线。'},
+     a:'AdLab 是 3 人团队，我负责需求、流程设计与上线交付；北京高校 OPC 社区网站是首期 FDE 公益实训课第 1 组的团队项目（和同学组队）；其余五个项目（三个具身智能 Skill、LookRoom、WallDive、hLime、MJ 象棋）都是我独立完成，从需求到上线。'},
     {k:['大模型','llm','模型','agent','智能体','提示词','prompt','rag','检索','评测','微调','api'],
      a:'我的大模型经验偏「应用落地」：提示词与结构化输出、检索增强、工具调用与智能体编排、效果评测；工程上做过 OpenAI 兼容接口接入、多模型切换（Seedream / Gemini / OpenAI）、超时或非法走法自动回落、Key 只留本机。MJ 象棋里大模型是可选项：不填也能玩，失败自动回落到内置引擎。'},
     {k:['产品经理','产品方法','prd','需求','用户研究','调研','指标','产品思维','产品'],
      a:'我修读产品经理导论，方法链是：用户调研（访谈、竞品）→ 需求分析（用户故事、优先级）→ 方案设计（PRD、原型）→ 指标设计（北极星、转化漏斗）→ 上线复盘。AdLab 就是按这套做的：访谈后把功能砍掉一半，从「功能越多越好」改成「可解释、可核验」。'},
     {k:['优势','能带来','为什么选','值得','亮点','特长','强项','凭什么','为什么是你'],
-     a:'三件事：① 能交付——5 个能点开、能下载的项目，从 0 到 1 独立或带队做完；② 懂产品——会做用户访谈和取舍，不只会写代码；③ 上手快——能用 AI 编程工具把想法变成可运行原型。给我一个具体任务，我能自己拆、自己做完、自己验收。'},
+     a:'三件事：① 能交付——7 个能点开、能下载的项目，从 0 到 1 独立或带队做完；② 懂产品——会做用户访谈和取舍，不只会写代码；③ 上手快——能用 AI 编程工具把想法变成可运行原型。给我一个具体任务，我能自己拆、自己做完、自己验收。'},
     {k:['实习经历','经历','工作经验','有没有实习','经验','空窗'],
-     a:'我没有正式的公司实习经历——这是我想补的第一段。但我有两个独立上线的成品、一个 3 人团队项目、5 个公开仓库，以及作品集里所有可验证的产出。要验证动手能力，我可以现场做 48 小时小任务。'},
+     a:'我没有正式的公司实习经历——这是我想补的第一段。但我有七个做完成的项目（含 3 人团队的 AdLab、FDE 实训课的 OPC 社区网站、3 个具身智能 Skill 和 4 个独立产品）、7 个公开仓库，以及作品集里所有可验证的产出。要验证动手能力，我可以现场做 48 小时小任务。'},
     {k:['现在','最近','下一步','接下来','规划','计划','未来'],
-     a:'眼下：把作品集和 5 个项目的 README 整理好，寒假找第一段 AI 应用开发实习；大一下开始补操作系统、数据库、分布式与 Python/后端。2027 年 4–5 月参加鸿雁杯，同时继续 AdLab 的国赛。'},
+     a:'眼下：把作品集和 7 个项目的 README 整理好，寒假找第一段 AI 应用开发实习；大一下开始补操作系统、数据库、分布式与 Python/后端。2027 年 4–5 月参加鸿雁杯，同时继续 AdLab 的国赛。'},
     {k:['这个网站','这个页面','网页','站点','部署','github pages','静态','前端'],
      a:'这个首页就是我的作品集：单个 HTML 文件 + 20 张 WebP，手写 CSS / JS，没有框架，托管在 GitHub Pages（cilin-dash.github.io/portfolio）。右下角这个小助手也是页面内置的本地知识库，不联网、不调大模型。'},
     {k:['学校','大学','北邮','北京邮电','专业','年级','几年级','大一','学历','bupt'],
@@ -1169,17 +1335,17 @@ body.ready .loop path{animation-play-state:running}
     {k:['内容','视频','剪辑','审美','抖音','账号','爆款','创作'],
      a:'内容线是我的审美来源：独立做过 AI 图像与视频创作，10+ 条作品、1 条爆款，也参与过学院宣传推文与创意素材制作；这条线现在主要用在 AdLab 的素材与封面判断上。这个作品集只放项目，不放社交媒体。'},
     {k:['下载','pdf','简历','看作品','保存'],
-     a:'作品集 PDF 就是这一页的打印版（A4 纵向 7 页），也可以直接往下看五个项目。',
+     a:'作品集 PDF 就是这一页的打印版（A4 纵向 9 页），也可以直接往下看七个项目。',
      links:[['下载作品集 PDF','portfolio.pdf'],['GitHub','https://github.com/cilin-dash']]},
     {k:['真实','数据','怎么验证','验证','可信','证据','能核对','靠谱'],
-     a:'所有数字都来自真实产出：AdLab 的复盘报告、版本对比、广告素材都是线上运行结果；LookRoom / WallDive / hLime / MJ 象棋的截图都是真实界面；源码和安装包都在 GitHub，能直接下载核对。'},
+     a:'所有数字都来自真实产出：AdLab 的复盘报告、版本对比、广告素材都是线上运行结果；LookRoom / WallDive / hLime / MJ 象棋 / OPC 社区的截图都是真实界面；3 个 Skill 的自检是脚本跑出来的（107 项 / 12 个单测）；源码和安装包都在 GitHub，能直接下载核对。'},
     {k:['你好','hi','hello','在吗','嗨','哈喽'],
      a:'你好，我是小吴的作品集助手。可以问我：做过哪些项目、实习时间、技术栈、AdLab 的奖项、怎么联系我。'},
     {k:['助手','机器人','chatbot','谁做的','你是ai','你是机器人','ai助手'],
      a:'这个问答助手是页面内置的本地知识库程序（关键词检索 + 预写好的答案），不联网、不调用大模型，所以不会编；内容都来自本页与各仓库 README。'}
   ];
-  var CHIPS = ['你做过哪些项目？','实习时间？','AdLab 拿过什么奖？','会什么技术？','怎么联系？'];
-  var PROJ = {adlab:['adlab','跨境','广告'], lookroom:['lookroom','换衣','试衣','换脸'], walldive:['walldive','壁纸','steam','创意工坊'], hlime:['hlime','待办'], mj:['mj','象棋','xiangqi']};
+  var CHIPS = ['你做过哪些项目？','实习时间？','AdLab 拿过什么奖？','具身 Skills 是什么？','会什么技术？','怎么联系？'];
+  var PROJ = {adlab:['adlab','跨境','广告'], skills:['skill','skills','具身','机器人','装配','仪表','预检'], opc:['opc','社区','fastgpt','fde','实训'], lookroom:['lookroom','换衣','试衣','换脸'], walldive:['walldive','壁纸','steam','创意工坊'], hlime:['hlime','待办'], mj:['mj','象棋','xiangqi']};
   var FALLBACK = {a:'这个问题我还没写好答案。你可以换个说法，或者试试：做过哪些项目、实习时间、技术栈、AdLab 的奖项、怎么联系我。也可以直接看下面对应的板块。', links:[['发邮件','mailto:gz070868@163.com'],['GitHub','https://github.com/cilin-dash']]};
 
   var body = document.getElementById('chatBody');
